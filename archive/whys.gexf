@@ -1,0 +1,493 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2026-12-08">
+    <creator>NetworkX 3.7</creator>
+  </meta>
+  <graph defaultedgetype="undirected" mode="static" name="">
+    <attributes mode="static" class="edge">
+      <attribute id="4" title="color" type="string" />
+    </attributes>
+    <attributes mode="static" class="node">
+      <attribute id="0" title="label_fr" type="string" />
+      <attribute id="1" title="quantity" type="long" />
+      <attribute id="2" title="size" type="long" />
+      <attribute id="3" title="color" type="string" />
+    </attributes>
+    <nodes>
+      <node id="Taxation+Burden++++++" label="Taxation+Burden++++++">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="4" />
+          <attvalue for="2" value="4" />
+        </attvalues>
+      </node>
+      <node id="Taxation" label="Taxation">
+        <attvalues>
+          <attvalue for="0" value="Taxation" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="#f46d43" />
+        </attvalues>
+      </node>
+      <node id="Burden" label="Burden">
+        <attvalues>
+          <attvalue for="0" value="Burden" />
+          <attvalue for="1" value="3" />
+          <attvalue for="2" value="3" />
+          <attvalue for="3" value="#d53e4f" />
+        </attvalues>
+      </node>
+      <node id="++++Interuption of Commerce+National Debt+National Bankruptcy+" label="++++Interuption of Commerce+National Debt+National Bankruptcy+">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="Interuption of Commerce" label="Interuption of Commerce">
+        <attvalues>
+          <attvalue for="0" value="Interuption of Commerce" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="#abdda4" />
+        </attvalues>
+      </node>
+      <node id="National Debt" label="National Debt">
+        <attvalues>
+          <attvalue for="0" value="National Debt" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="#fdae61" />
+        </attvalues>
+      </node>
+      <node id="National Bankruptcy" label="National Bankruptcy">
+        <attvalues>
+          <attvalue for="0" value="National Bankruptcy" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="#66c2a5" />
+        </attvalues>
+      </node>
+      <node id="+Burden++++National Debt++" label="+Burden++++National Debt++">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="2" />
+        </attvalues>
+      </node>
+      <node id="Taxation+++++National Debt++" label="Taxation+++++National Debt++">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="+Burden+Waste+++++" label="+Burden+Waste+++++">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="3" />
+          <attvalue for="2" value="3" />
+        </attvalues>
+      </node>
+      <node id="Waste" label="Waste">
+        <attvalues>
+          <attvalue for="0" value="Waste" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="#fee08b" />
+        </attvalues>
+      </node>
+      <node id="+Burden+++++National Bankruptcy+" label="+Burden+++++National Bankruptcy+">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="Taxation++++Interuption of Commerce+National Debt++" label="Taxation++++Interuption of Commerce+National Debt++">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="2" />
+        </attvalues>
+      </node>
+      <node id="Taxation+Burden+Waste+++++" label="Taxation+Burden+Waste+++++">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="Taxation+Burden++++National Debt++" label="Taxation+Burden++++National Debt++">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="3" />
+          <attvalue for="2" value="3" />
+        </attvalues>
+      </node>
+      <node id="+Burden++++National Debt++Money Could be Better Spent Elsewhere" label="+Burden++++National Debt++Money Could be Better Spent Elsewhere">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="Money Could be Better Spent Elsewhere" label="Money Could be Better Spent Elsewhere">
+        <attvalues>
+          <attvalue for="0" value="Money Could be Better Spent Elsewhere" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="#e6f598" />
+        </attvalues>
+      </node>
+      <node id="Taxation+Burden++++++Money Could be Better Spent Elsewhere" label="Taxation+Burden++++++Money Could be Better Spent Elsewhere">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="Taxation+Burden+Waste++++National Bankruptcy+" label="Taxation+Burden+Waste++++National Bankruptcy+">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="Taxation+Burden+Waste+++National Debt++" label="Taxation+Burden+Waste+++National Debt++">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="Taxation+Burden+++Interuption of Commerce+National Debt++" label="Taxation+Burden+++Interuption of Commerce+National Debt++">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="+Burden+Waste+Men Removed from Indutry++National Debt++Money Could be Better Spent Elsewhere" label="+Burden+Waste+Men Removed from Indutry++National Debt++Money Could be Better Spent Elsewhere">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="Men Removed from Indutry" label="Men Removed from Indutry">
+        <attvalues>
+          <attvalue for="0" value="Men Removed from Indutry" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="#3288bd" />
+        </attvalues>
+      </node>
+      <node id="Taxation+++++++Money Could be Better Spent Elsewhere" label="Taxation+++++++Money Could be Better Spent Elsewhere">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="Taxation+Burden++Men Removed from Indutry++++" label="Taxation+Burden++Men Removed from Indutry++++">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="+++Men Removed from Indutry++National Debt++" label="+++Men Removed from Indutry++National Debt++">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="+Burden+Waste+++++Money Could be Better Spent Elsewhere" label="+Burden+Waste+++++Money Could be Better Spent Elsewhere">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+    </nodes>
+    <edges>
+      <edge source="Taxation+Burden++++++" target="Taxation" id="0" weight="4">
+        <attvalues>
+          <attvalue for="4" value="#f46d43" />
+        </attvalues>
+      </edge>
+      <edge source="Taxation+Burden++++++" target="Burden" id="1" weight="4">
+        <attvalues>
+          <attvalue for="4" value="#d53e4f" />
+        </attvalues>
+      </edge>
+      <edge source="Taxation" target="Taxation+++++National Debt++" id="2" weight="1">
+        <attvalues>
+          <attvalue for="4" value="#f46d43" />
+        </attvalues>
+      </edge>
+      <edge source="Taxation" target="Taxation++++Interuption of Commerce+National Debt++" id="3" weight="2">
+        <attvalues>
+          <attvalue for="4" value="#f46d43" />
+        </attvalues>
+      </edge>
+      <edge source="Taxation" target="Taxation+Burden+Waste+++++" id="4" weight="1">
+        <attvalues>
+          <attvalue for="4" value="#f46d43" />
+        </attvalues>
+      </edge>
+      <edge source="Taxation" target="Taxation+Burden++++National Debt++" id="5" weight="3">
+        <attvalues>
+          <attvalue for="4" value="#f46d43" />
+        </attvalues>
+      </edge>
+      <edge source="Taxation" target="Taxation+Burden++++++Money Could be Better Spent Elsewhere" id="6" weight="1">
+        <attvalues>
+          <attvalue for="4" value="#f46d43" />
+        </attvalues>
+      </edge>
+      <edge source="Taxation" target="Taxation+Burden+Waste++++National Bankruptcy+" id="7" weight="1">
+        <attvalues>
+          <attvalue for="4" value="#f46d43" />
+        </attvalues>
+      </edge>
+      <edge source="Taxation" target="Taxation+Burden+Waste+++National Debt++" id="8" weight="1">
+        <attvalues>
+          <attvalue for="4" value="#f46d43" />
+        </attvalues>
+      </edge>
+      <edge source="Taxation" target="Taxation+Burden+++Interuption of Commerce+National Debt++" id="9" weight="1">
+        <attvalues>
+          <attvalue for="4" value="#f46d43" />
+        </attvalues>
+      </edge>
+      <edge source="Taxation" target="Taxation+++++++Money Could be Better Spent Elsewhere" id="10" weight="1">
+        <attvalues>
+          <attvalue for="4" value="#f46d43" />
+        </attvalues>
+      </edge>
+      <edge source="Taxation" target="Taxation+Burden++Men Removed from Indutry++++" id="11" weight="1">
+        <attvalues>
+          <attvalue for="4" value="#f46d43" />
+        </attvalues>
+      </edge>
+      <edge source="Burden" target="+Burden++++National Debt++" id="12" weight="2">
+        <attvalues>
+          <attvalue for="4" value="#d53e4f" />
+        </attvalues>
+      </edge>
+      <edge source="Burden" target="+Burden+Waste+++++" id="13" weight="3">
+        <attvalues>
+          <attvalue for="4" value="#d53e4f" />
+        </attvalues>
+      </edge>
+      <edge source="Burden" target="+Burden+++++National Bankruptcy+" id="14" weight="1">
+        <attvalues>
+          <attvalue for="4" value="#d53e4f" />
+        </attvalues>
+      </edge>
+      <edge source="Burden" target="Taxation+Burden+Waste+++++" id="15" weight="1">
+        <attvalues>
+          <attvalue for="4" value="#d53e4f" />
+        </attvalues>
+      </edge>
+      <edge source="Burden" target="Taxation+Burden++++National Debt++" id="16" weight="3">
+        <attvalues>
+          <attvalue for="4" value="#d53e4f" />
+        </attvalues>
+      </edge>
+      <edge source="Burden" target="+Burden++++National Debt++Money Could be Better Spent Elsewhere" id="17" weight="1">
+        <attvalues>
+          <attvalue for="4" value="#d53e4f" />
+        </attvalues>
+      </edge>
+      <edge source="Burden" target="Taxation+Burden++++++Money Could be Better Spent Elsewhere" id="18" weight="1">
+        <attvalues>
+          <attvalue for="4" value="#d53e4f" />
+        </attvalues>
+      </edge>
+      <edge source="Burden" target="Taxation+Burden+Waste++++National Bankruptcy+" id="19" weight="1">
+        <attvalues>
+          <attvalue for="4" value="#d53e4f" />
+        </attvalues>
+      </edge>
+      <edge source="Burden" target="Taxation+Burden+Waste+++National Debt++" id="20" weight="1">
+        <attvalues>
+          <attvalue for="4" value="#d53e4f" />
+        </attvalues>
+      </edge>
+      <edge source="Burden" target="Taxation+Burden+++Interuption of Commerce+National Debt++" id="21" weight="1">
+        <attvalues>
+          <attvalue for="4" value="#d53e4f" />
+        </attvalues>
+      </edge>
+      <edge source="Burden" target="+Burden+Waste+Men Removed from Indutry++National Debt++Money Could be Better Spent Elsewhere" id="22" weight="1">
+        <attvalues>
+          <attvalue for="4" value="#d53e4f" />
+        </attvalues>
+      </edge>
+      <edge source="Burden" target="Taxation+Burden++Men Removed from Indutry++++" id="23" weight="1">
+        <attvalues>
+          <attvalue for="4" value="#d53e4f" />
+        </attvalues>
+      </edge>
+      <edge source="Burden" target="+Burden+Waste+++++Money Could be Better Spent Elsewhere" id="24" weight="1">
+        <attvalues>
+          <attvalue for="4" value="#d53e4f" />
+        </attvalues>
+      </edge>
+      <edge source="++++Interuption of Commerce+National Debt+National Bankruptcy+" target="Interuption of Commerce" id="25" weight="1">
+        <attvalues>
+          <attvalue for="4" value="#abdda4" />
+        </attvalues>
+      </edge>
+      <edge source="++++Interuption of Commerce+National Debt+National Bankruptcy+" target="National Debt" id="26" weight="1">
+        <attvalues>
+          <attvalue for="4" value="#fdae61" />
+        </attvalues>
+      </edge>
+      <edge source="++++Interuption of Commerce+National Debt+National Bankruptcy+" target="National Bankruptcy" id="27" weight="1">
+        <attvalues>
+          <attvalue for="4" value="#66c2a5" />
+        </attvalues>
+      </edge>
+      <edge source="Interuption of Commerce" target="Taxation++++Interuption of Commerce+National Debt++" id="28" weight="2">
+        <attvalues>
+          <attvalue for="4" value="#abdda4" />
+        </attvalues>
+      </edge>
+      <edge source="Interuption of Commerce" target="Taxation+Burden+++Interuption of Commerce+National Debt++" id="29" weight="1">
+        <attvalues>
+          <attvalue for="4" value="#abdda4" />
+        </attvalues>
+      </edge>
+      <edge source="National Debt" target="+Burden++++National Debt++" id="30" weight="2">
+        <attvalues>
+          <attvalue for="4" value="#fdae61" />
+        </attvalues>
+      </edge>
+      <edge source="National Debt" target="Taxation+++++National Debt++" id="31" weight="1">
+        <attvalues>
+          <attvalue for="4" value="#fdae61" />
+        </attvalues>
+      </edge>
+      <edge source="National Debt" target="Taxation++++Interuption of Commerce+National Debt++" id="32" weight="2">
+        <attvalues>
+          <attvalue for="4" value="#fdae61" />
+        </attvalues>
+      </edge>
+      <edge source="National Debt" target="Taxation+Burden++++National Debt++" id="33" weight="3">
+        <attvalues>
+          <attvalue for="4" value="#fdae61" />
+        </attvalues>
+      </edge>
+      <edge source="National Debt" target="+Burden++++National Debt++Money Could be Better Spent Elsewhere" id="34" weight="1">
+        <attvalues>
+          <attvalue for="4" value="#fdae61" />
+        </attvalues>
+      </edge>
+      <edge source="National Debt" target="Taxation+Burden+Waste+++National Debt++" id="35" weight="1">
+        <attvalues>
+          <attvalue for="4" value="#fdae61" />
+        </attvalues>
+      </edge>
+      <edge source="National Debt" target="Taxation+Burden+++Interuption of Commerce+National Debt++" id="36" weight="1">
+        <attvalues>
+          <attvalue for="4" value="#fdae61" />
+        </attvalues>
+      </edge>
+      <edge source="National Debt" target="+Burden+Waste+Men Removed from Indutry++National Debt++Money Could be Better Spent Elsewhere" id="37" weight="1">
+        <attvalues>
+          <attvalue for="4" value="#fdae61" />
+        </attvalues>
+      </edge>
+      <edge source="National Debt" target="+++Men Removed from Indutry++National Debt++" id="38" weight="1">
+        <attvalues>
+          <attvalue for="4" value="#fdae61" />
+        </attvalues>
+      </edge>
+      <edge source="National Bankruptcy" target="+Burden+++++National Bankruptcy+" id="39" weight="1">
+        <attvalues>
+          <attvalue for="4" value="#66c2a5" />
+        </attvalues>
+      </edge>
+      <edge source="National Bankruptcy" target="Taxation+Burden+Waste++++National Bankruptcy+" id="40" weight="1">
+        <attvalues>
+          <attvalue for="4" value="#66c2a5" />
+        </attvalues>
+      </edge>
+      <edge source="+Burden+Waste+++++" target="Waste" id="41" weight="3">
+        <attvalues>
+          <attvalue for="4" value="#fee08b" />
+        </attvalues>
+      </edge>
+      <edge source="Waste" target="Taxation+Burden+Waste+++++" id="42" weight="1">
+        <attvalues>
+          <attvalue for="4" value="#fee08b" />
+        </attvalues>
+      </edge>
+      <edge source="Waste" target="Taxation+Burden+Waste++++National Bankruptcy+" id="43" weight="1">
+        <attvalues>
+          <attvalue for="4" value="#fee08b" />
+        </attvalues>
+      </edge>
+      <edge source="Waste" target="Taxation+Burden+Waste+++National Debt++" id="44" weight="1">
+        <attvalues>
+          <attvalue for="4" value="#fee08b" />
+        </attvalues>
+      </edge>
+      <edge source="Waste" target="+Burden+Waste+Men Removed from Indutry++National Debt++Money Could be Better Spent Elsewhere" id="45" weight="1">
+        <attvalues>
+          <attvalue for="4" value="#fee08b" />
+        </attvalues>
+      </edge>
+      <edge source="Waste" target="+Burden+Waste+++++Money Could be Better Spent Elsewhere" id="46" weight="1">
+        <attvalues>
+          <attvalue for="4" value="#fee08b" />
+        </attvalues>
+      </edge>
+      <edge source="+Burden++++National Debt++Money Could be Better Spent Elsewhere" target="Money Could be Better Spent Elsewhere" id="47" weight="1">
+        <attvalues>
+          <attvalue for="4" value="#e6f598" />
+        </attvalues>
+      </edge>
+      <edge source="Money Could be Better Spent Elsewhere" target="Taxation+Burden++++++Money Could be Better Spent Elsewhere" id="48" weight="1">
+        <attvalues>
+          <attvalue for="4" value="#e6f598" />
+        </attvalues>
+      </edge>
+      <edge source="Money Could be Better Spent Elsewhere" target="+Burden+Waste+Men Removed from Indutry++National Debt++Money Could be Better Spent Elsewhere" id="49" weight="1">
+        <attvalues>
+          <attvalue for="4" value="#e6f598" />
+        </attvalues>
+      </edge>
+      <edge source="Money Could be Better Spent Elsewhere" target="Taxation+++++++Money Could be Better Spent Elsewhere" id="50" weight="1">
+        <attvalues>
+          <attvalue for="4" value="#e6f598" />
+        </attvalues>
+      </edge>
+      <edge source="Money Could be Better Spent Elsewhere" target="+Burden+Waste+++++Money Could be Better Spent Elsewhere" id="51" weight="1">
+        <attvalues>
+          <attvalue for="4" value="#e6f598" />
+        </attvalues>
+      </edge>
+      <edge source="+Burden+Waste+Men Removed from Indutry++National Debt++Money Could be Better Spent Elsewhere" target="Men Removed from Indutry" id="52" weight="1">
+        <attvalues>
+          <attvalue for="4" value="#3288bd" />
+        </attvalues>
+      </edge>
+      <edge source="Men Removed from Indutry" target="Taxation+Burden++Men Removed from Indutry++++" id="53" weight="1">
+        <attvalues>
+          <attvalue for="4" value="#3288bd" />
+        </attvalues>
+      </edge>
+      <edge source="Men Removed from Indutry" target="+++Men Removed from Indutry++National Debt++" id="54" weight="1">
+        <attvalues>
+          <attvalue for="4" value="#3288bd" />
+        </attvalues>
+      </edge>
+    </edges>
+  </graph>
+</gexf>

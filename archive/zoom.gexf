@@ -1,0 +1,759 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2026-12-07">
+    <creator>NetworkX 3.7</creator>
+  </meta>
+  <graph defaultedgetype="undirected" mode="static" name="">
+    <attributes mode="static" class="node">
+      <attribute id="0" title="label_fr" type="string" />
+      <attribute id="1" title="quantity" type="long" />
+      <attribute id="2" title="size" type="long" />
+    </attributes>
+    <nodes>
+      <node id="Militarism Costs Money++Militarism Hampers Economic Interests++++++++++++++++&quot;Burden&quot;++++++++" label="Militarism Costs Money++Militarism Hampers Economic Interests++++++++++++++++&quot;Burden&quot;++++++++">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="4" />
+          <attvalue for="2" value="4" />
+        </attvalues>
+      </node>
+      <node id="Militarism Costs Money" label="Militarism Costs Money">
+        <attvalues>
+          <attvalue for="0" value="Militarism Costs Money" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="19" />
+        </attvalues>
+      </node>
+      <node id="Militarism Hampers Economic Interests" label="Militarism Hampers Economic Interests">
+        <attvalues>
+          <attvalue for="0" value="Militarism Hampers Economic Interests" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="2" />
+        </attvalues>
+      </node>
+      <node id="&quot;Burden&quot;" label="&quot;Burden&quot;">
+        <attvalues>
+          <attvalue for="0" value="&quot;Burden&quot;" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="Militarism Costs Money++Militarism Hampers Economic Interests++++++++++++++++&quot;Burden&quot;+Taxation+++++++" label="Militarism Costs Money++Militarism Hampers Economic Interests++++++++++++++++&quot;Burden&quot;+Taxation+++++++">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="3" />
+          <attvalue for="2" value="3" />
+        </attvalues>
+      </node>
+      <node id="Taxation" label="Taxation">
+        <attvalues>
+          <attvalue for="0" value="Taxation" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="Militarism Costs Money++++++++++War spending could be better spent elsewhere++++++++++++++++" label="Militarism Costs Money++++++++++War spending could be better spent elsewhere++++++++++++++++">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="12" />
+          <attvalue for="2" value="12" />
+        </attvalues>
+      </node>
+      <node id="War spending could be better spent elsewhere" label="War spending could be better spent elsewhere">
+        <attvalues>
+          <attvalue for="0" value="War spending could be better spent elsewhere" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="Militarism Costs Money++Militarism Hampers Economic Interests++++++++++++++++++National Debt+++++war disrupt commerce+" label="Militarism Costs Money++Militarism Hampers Economic Interests++++++++++++++++++National Debt+++++war disrupt commerce+">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="National Debt" label="National Debt">
+        <attvalues>
+          <attvalue for="0" value="National Debt" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="war disrupt commerce" label="war disrupt commerce">
+        <attvalues>
+          <attvalue for="0" value="war disrupt commerce" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="Militarism Costs Money++Militarism Hampers Economic Interests++++++++++++++++&quot;Burden&quot;++National Debt++++++" label="Militarism Costs Money++Militarism Hampers Economic Interests++++++++++++++++&quot;Burden&quot;++National Debt++++++">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="2" />
+        </attvalues>
+      </node>
+      <node id="Militarism Costs Money+++++++++++++++People don't like spending money on war++++Taxation+++++++" label="Militarism Costs Money+++++++++++++++People don't like spending money on war++++Taxation+++++++">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="People don't like spending money on war" label="People don't like spending money on war">
+        <attvalues>
+          <attvalue for="0" value="People don't like spending money on war" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="++Militarism Hampers Economic Interests++++++++++++++++++++++Colony: make it worth it++" label="++Militarism Hampers Economic Interests++++++++++++++++++++++Colony: make it worth it++">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="Colony: make it worth it" label="Colony: make it worth it">
+        <attvalues>
+          <attvalue for="0" value="Colony: make it worth it" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="Militarism Costs Money++++++++++++++++++++++++++Money as limiting reactant in war" label="Militarism Costs Money++++++++++++++++++++++++++Money as limiting reactant in war">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="Money as limiting reactant in war" label="Money as limiting reactant in war">
+        <attvalues>
+          <attvalue for="0" value="Money as limiting reactant in war" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="Militarism Costs Money+++++++++++++++++++Taxation+National Debt++++++" label="Militarism Costs Money+++++++++++++++++++Taxation+National Debt++++++">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="Militarism Costs Money++Militarism Hampers Economic Interests++++++++++++++++++National Debt++++++" label="Militarism Costs Money++Militarism Hampers Economic Interests++++++++++++++++++National Debt++++++">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="2" />
+        </attvalues>
+      </node>
+      <node id="Militarism Costs Money++Militarism Hampers Economic Interests++++++++++++++++&quot;Burden&quot;+++++War Destroys / bankrupts the economy of a nation+++" label="Militarism Costs Money++Militarism Hampers Economic Interests++++++++++++++++&quot;Burden&quot;+++++War Destroys / bankrupts the economy of a nation+++">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="2" />
+        </attvalues>
+      </node>
+      <node id="War Destroys / bankrupts the economy of a nation" label="War Destroys / bankrupts the economy of a nation">
+        <attvalues>
+          <attvalue for="0" value="War Destroys / bankrupts the economy of a nation" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="Militarism Costs Money++Militarism Hampers Economic Interests+++++++++++++++++Taxation+National Debt++++++Money as limiting reactant in war" label="Militarism Costs Money++Militarism Hampers Economic Interests+++++++++++++++++Taxation+National Debt++++++Money as limiting reactant in war">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="Militarism Costs Money++Militarism Hampers Economic Interests+++++++++++++People don't like spending money on war+Arbitration makes more financial sense+++Taxation+National Debt++War interupts commercial interests++++" label="Militarism Costs Money++Militarism Hampers Economic Interests+++++++++++++People don't like spending money on war+Arbitration makes more financial sense+++Taxation+National Debt++War interupts commercial interests++++">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="Arbitration makes more financial sense" label="Arbitration makes more financial sense">
+        <attvalues>
+          <attvalue for="0" value="Arbitration makes more financial sense" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="War interupts commercial interests" label="War interupts commercial interests">
+        <attvalues>
+          <attvalue for="0" value="War interupts commercial interests" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="Militarism Costs Money+++++++++++++++People don't like spending money on war+++++++++++" label="Militarism Costs Money+++++++++++++++People don't like spending money on war+++++++++++">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="3" />
+          <attvalue for="2" value="3" />
+        </attvalues>
+      </node>
+      <node id="Militarism Costs Money+++++++++++++++++++Taxation+++++++" label="Militarism Costs Money+++++++++++++++++++Taxation+++++++">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="Militarism Costs Money+++++Current Economic Systems Fuel War+++++++++++++++++++++" label="Militarism Costs Money+++++Current Economic Systems Fuel War+++++++++++++++++++++">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="Current Economic Systems Fuel War" label="Current Economic Systems Fuel War">
+        <attvalues>
+          <attvalue for="0" value="Current Economic Systems Fuel War" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="Militarism Costs Money++++++++++War spending could be better spent elsewhere++++War spending is Waste++++++++++++" label="Militarism Costs Money++++++++++War spending could be better spent elsewhere++++War spending is Waste++++++++++++">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="5" />
+          <attvalue for="2" value="5" />
+        </attvalues>
+      </node>
+      <node id="War spending is Waste" label="War spending is Waste">
+        <attvalues>
+          <attvalue for="0" value="War spending is Waste" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="Militarism Costs Money++Militarism Hampers Economic Interests+++++Opposition to war tax leads to socialism++++++War -&gt; Personal economy+++++&quot;Burden&quot;+Taxation+++++++" label="Militarism Costs Money++Militarism Hampers Economic Interests+++++Opposition to war tax leads to socialism++++++War -&gt; Personal economy+++++&quot;Burden&quot;+Taxation+++++++">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="Opposition to war tax leads to socialism" label="Opposition to war tax leads to socialism">
+        <attvalues>
+          <attvalue for="0" value="Opposition to war tax leads to socialism" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="War -&gt; Personal economy" label="War -&gt; Personal economy">
+        <attvalues>
+          <attvalue for="0" value="War -&gt; Personal economy" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="Militarism Costs Money++++++++++++war as luxury/indulgent++++++++++++++" label="Militarism Costs Money++++++++++++war as luxury/indulgent++++++++++++++">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="war as luxury/indulgent" label="war as luxury/indulgent">
+        <attvalues>
+          <attvalue for="0" value="war as luxury/indulgent" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="Militarism Costs Money++Militarism Hampers Economic Interests++++++++++++++++&quot;Burden&quot;+Taxation+National Debt++++++" label="Militarism Costs Money++Militarism Hampers Economic Interests++++++++++++++++&quot;Burden&quot;+Taxation+National Debt++++++">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="2" />
+        </attvalues>
+      </node>
+      <node id="Militarism Costs Money++Militarism Hampers Economic Interests++++++++War spending could be better spent elsewhere++++++++++National Debt++++++" label="Militarism Costs Money++Militarism Hampers Economic Interests++++++++War spending could be better spent elsewhere++++++++++National Debt++++++">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="Militarism Costs Money++++++++++++++War spending is Waste++++++++++++" label="Militarism Costs Money++++++++++++++War spending is Waste++++++++++++">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="3" />
+          <attvalue for="2" value="3" />
+        </attvalues>
+      </node>
+      <node id="Militarism Costs Money++Militarism Hampers Economic Interests++++++++War spending could be better spent elsewhere++++++++&quot;Burden&quot;+Taxation+++++++" label="Militarism Costs Money++Militarism Hampers Economic Interests++++++++War spending could be better spent elsewhere++++++++&quot;Burden&quot;+Taxation+++++++">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="Militarism Costs Money++++++++++War spending could be better spent elsewhere++war as luxury/indulgent++++Arbitration makes more financial sense++++++++++" label="Militarism Costs Money++++++++++War spending could be better spent elsewhere++war as luxury/indulgent++++Arbitration makes more financial sense++++++++++">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="Militarism Costs Money++Militarism Hampers Economic Interests++++++++++++War spending is Waste++++&quot;Burden&quot;+Taxation+++++++" label="Militarism Costs Money++Militarism Hampers Economic Interests++++++++++++War spending is Waste++++&quot;Burden&quot;+Taxation+++++++">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="2" />
+        </attvalues>
+      </node>
+      <node id="Militarism Costs Money++++++++++War spending could be better spent elsewhere++++War spending is Waste+++++Taxation+++++++" label="Militarism Costs Money++++++++++War spending could be better spent elsewhere++++War spending is Waste+++++Taxation+++++++">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="Militarism Costs Money+++++++++++++++++War Spending is a failure of Gvmn. to preactice economy++Taxation+++++++" label="Militarism Costs Money+++++++++++++++++War Spending is a failure of Gvmn. to preactice economy++Taxation+++++++">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="War Spending is a failure of Gvmn. to preactice economy" label="War Spending is a failure of Gvmn. to preactice economy">
+        <attvalues>
+          <attvalue for="0" value="War Spending is a failure of Gvmn. to preactice economy" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="Militarism Costs Money++Militarism Hampers Economic Interests++++++++++++++++&quot;Burden&quot;+Taxation+National Debt+++War Destroys / bankrupts the economy of a nation+++" label="Militarism Costs Money++Militarism Hampers Economic Interests++++++++++++++++&quot;Burden&quot;+Taxation+National Debt+++War Destroys / bankrupts the economy of a nation+++">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="Militarism Costs Money+++++++++Armament is useless in an age of peace++++++++++Taxation+++++++" label="Militarism Costs Money+++++++++Armament is useless in an age of peace++++++++++Taxation+++++++">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="Armament is useless in an age of peace" label="Armament is useless in an age of peace">
+        <attvalues>
+          <attvalue for="0" value="Armament is useless in an age of peace" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="Militarism Costs Money++++++++War as unprofitable / financial loss+++++++++++Taxation+++++++" label="Militarism Costs Money++++++++War as unprofitable / financial loss+++++++++++Taxation+++++++">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="War as unprofitable / financial loss" label="War as unprofitable / financial loss">
+        <attvalues>
+          <attvalue for="0" value="War as unprofitable / financial loss" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="Militarism Costs Money++Militarism Hampers Economic Interests++Current Economic Systems Prevent War++++War as unprofitable / financial loss++++++War spending is Waste++++&quot;Burden&quot;+Taxation++++War Destroys / bankrupts the economy of a nation+++" label="Militarism Costs Money++Militarism Hampers Economic Interests++Current Economic Systems Prevent War++++War as unprofitable / financial loss++++++War spending is Waste++++&quot;Burden&quot;+Taxation++++War Destroys / bankrupts the economy of a nation+++">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="Current Economic Systems Prevent War" label="Current Economic Systems Prevent War">
+        <attvalues>
+          <attvalue for="0" value="Current Economic Systems Prevent War" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="Militarism Costs Money++Militarism Hampers Economic Interests++Current Economic Systems Prevent War++++++++++++++&quot;Burden&quot;+Taxation+National Debt++++++Money as limiting reactant in war" label="Militarism Costs Money++Militarism Hampers Economic Interests++Current Economic Systems Prevent War++++++++++++++&quot;Burden&quot;+Taxation+National Debt++++++Money as limiting reactant in war">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="++Militarism Hampers Economic Interests++Current Economic Systems Prevent War++Strategic Use of Economic Power Can Prevent War++++++++++++++++War interupts commercial interests+War Destroys / bankrupts the economy of a nation+++" label="++Militarism Hampers Economic Interests++Current Economic Systems Prevent War++Strategic Use of Economic Power Can Prevent War++++++++++++++++War interupts commercial interests+War Destroys / bankrupts the economy of a nation+++">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="Strategic Use of Economic Power Can Prevent War" label="Strategic Use of Economic Power Can Prevent War">
+        <attvalues>
+          <attvalue for="0" value="Strategic Use of Economic Power Can Prevent War" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="Militarism Costs Money+Peace Efforts Cost Money+++++++++++++++++++++++++" label="Militarism Costs Money+Peace Efforts Cost Money+++++++++++++++++++++++++">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="Peace Efforts Cost Money" label="Peace Efforts Cost Money">
+        <attvalues>
+          <attvalue for="0" value="Peace Efforts Cost Money" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="Militarism Costs Money++++++Strategic Use of Economic Power Can Prevent War++++++++++++++++++++Money as limiting reactant in war" label="Militarism Costs Money++++++Strategic Use of Economic Power Can Prevent War++++++++++++++++++++Money as limiting reactant in war">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="Militarism Costs Money++Militarism Hampers Economic Interests++++++++++++War spending is Waste++++&quot;Burden&quot;++National Debt+economic loss from men not in workforce+++++" label="Militarism Costs Money++Militarism Hampers Economic Interests++++++++++++War spending is Waste++++&quot;Burden&quot;++National Debt+economic loss from men not in workforce+++++">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="economic loss from men not in workforce" label="economic loss from men not in workforce">
+        <attvalues>
+          <attvalue for="0" value="economic loss from men not in workforce" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="Militarism Costs Money+Peace Efforts Cost Money+++Current Economic Systems Prevent War+++++++++++++++Taxation+++++++" label="Militarism Costs Money+Peace Efforts Cost Money+++Current Economic Systems Prevent War+++++++++++++++Taxation+++++++">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="Militarism Costs Money++Militarism Hampers Economic Interests+++++Opposition to war tax leads to socialism+++++++++++&quot;Burden&quot;++++++++" label="Militarism Costs Money++Militarism Hampers Economic Interests+++++Opposition to war tax leads to socialism+++++++++++&quot;Burden&quot;++++++++">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="Militarism Costs Money++Militarism Hampers Economic Interests+++++++++++++++++++++++war disrupt commerce+" label="Militarism Costs Money++Militarism Hampers Economic Interests+++++++++++++++++++++++war disrupt commerce+">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="Militarism Costs Money++Militarism Hampers Economic Interests++++++++War spending could be better spent elsewhere+++++++++Taxation+National Debt++++++" label="Militarism Costs Money++Militarism Hampers Economic Interests++++++++War spending could be better spent elsewhere+++++++++Taxation+National Debt++++++">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="Militarism Costs Money++Militarism Hampers Economic Interests++++++++++++War spending is Waste++++&quot;Burden&quot;++++++++" label="Militarism Costs Money++Militarism Hampers Economic Interests++++++++++++War spending is Waste++++&quot;Burden&quot;++++++++">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="Militarism Costs Money+++++++++Armament is useless in an age of peace+++++++++++++++++" label="Militarism Costs Money+++++++++Armament is useless in an age of peace+++++++++++++++++">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="Militarism Costs Money++Militarism Hampers Economic Interests++++++++++++++++&quot;Burden&quot;+Taxation++economic loss from men not in workforce+++++" label="Militarism Costs Money++Militarism Hampers Economic Interests++++++++++++++++&quot;Burden&quot;+Taxation++economic loss from men not in workforce+++++">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="Militarism Costs Money++Militarism Hampers Economic Interests++++++++++++++++++National Debt+economic loss from men not in workforce+++++" label="Militarism Costs Money++Militarism Hampers Economic Interests++++++++++++++++++National Debt+economic loss from men not in workforce+++++">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="Militarism Costs Money++Militarism Hampers Economic Interests++++++++War spending could be better spent elsewhere++++War spending is Waste++++&quot;Burden&quot;++++++++" label="Militarism Costs Money++Militarism Hampers Economic Interests++++++++War spending could be better spent elsewhere++++War spending is Waste++++&quot;Burden&quot;++++++++">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="Militarism Costs Money++++++++++War spending could be better spent elsewhere++war as luxury/indulgent++War spending is Waste++++++++++++" label="Militarism Costs Money++++++++++War spending could be better spent elsewhere++war as luxury/indulgent++War spending is Waste++++++++++++">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="Militarism Costs Money+Peace Efforts Cost Money+++++++++++++War spending is Waste+++++Taxation+++++++" label="Militarism Costs Money+Peace Efforts Cost Money+++++++++++++War spending is Waste+++++Taxation+++++++">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="Militarism Costs Money++Militarism Hampers Economic Interests++++++++War spending could be better spent elsewhere+militarism is a drain on resource+++++++++++++++" label="Militarism Costs Money++Militarism Hampers Economic Interests++++++++War spending could be better spent elsewhere+militarism is a drain on resource+++++++++++++++">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="militarism is a drain on resource" label="militarism is a drain on resource">
+        <attvalues>
+          <attvalue for="0" value="militarism is a drain on resource" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="Militarism Costs Money++Militarism Hampers Economic Interests+Militarism Supports Economic Interests++++++++++++++++Taxation+++++++" label="Militarism Costs Money++Militarism Hampers Economic Interests+Militarism Supports Economic Interests++++++++++++++++Taxation+++++++">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="Militarism Supports Economic Interests" label="Militarism Supports Economic Interests">
+        <attvalues>
+          <attvalue for="0" value="Militarism Supports Economic Interests" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="Militarism Costs Money++++++++++++++War spending is Waste+++War Spending is a failure of Gvmn. to preactice economy+++++++++" label="Militarism Costs Money++++++++++++++War spending is Waste+++War Spending is a failure of Gvmn. to preactice economy+++++++++">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="Militarism Costs Money++Militarism Hampers Economic Interests++++++++++++++++++++War interupts commercial interests++++" label="Militarism Costs Money++Militarism Hampers Economic Interests++++++++++++++++++++War interupts commercial interests++++">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+    </nodes>
+    <edges>
+      <edge source="Militarism Costs Money++Militarism Hampers Economic Interests++++++++++++++++&quot;Burden&quot;++++++++" target="Militarism Costs Money" id="0" />
+      <edge source="Militarism Costs Money++Militarism Hampers Economic Interests++++++++++++++++&quot;Burden&quot;++++++++" target="Militarism Hampers Economic Interests" id="1" />
+      <edge source="Militarism Costs Money++Militarism Hampers Economic Interests++++++++++++++++&quot;Burden&quot;++++++++" target="&quot;Burden&quot;" id="2" />
+      <edge source="Militarism Costs Money" target="Militarism Costs Money++Militarism Hampers Economic Interests++++++++++++++++&quot;Burden&quot;+Taxation+++++++" id="3" />
+      <edge source="Militarism Costs Money" target="Militarism Costs Money++++++++++War spending could be better spent elsewhere++++++++++++++++" id="4" />
+      <edge source="Militarism Costs Money" target="Militarism Costs Money++Militarism Hampers Economic Interests++++++++++++++++++National Debt+++++war disrupt commerce+" id="5" />
+      <edge source="Militarism Costs Money" target="Militarism Costs Money++Militarism Hampers Economic Interests++++++++++++++++&quot;Burden&quot;++National Debt++++++" id="6" />
+      <edge source="Militarism Costs Money" target="Militarism Costs Money+++++++++++++++People don't like spending money on war++++Taxation+++++++" id="7" />
+      <edge source="Militarism Costs Money" target="Militarism Costs Money++++++++++++++++++++++++++Money as limiting reactant in war" id="8" />
+      <edge source="Militarism Costs Money" target="Militarism Costs Money+++++++++++++++++++Taxation+National Debt++++++" id="9" />
+      <edge source="Militarism Costs Money" target="Militarism Costs Money++Militarism Hampers Economic Interests++++++++++++++++++National Debt++++++" id="10" />
+      <edge source="Militarism Costs Money" target="Militarism Costs Money++Militarism Hampers Economic Interests++++++++++++++++&quot;Burden&quot;+++++War Destroys / bankrupts the economy of a nation+++" id="11" />
+      <edge source="Militarism Costs Money" target="Militarism Costs Money++Militarism Hampers Economic Interests+++++++++++++++++Taxation+National Debt++++++Money as limiting reactant in war" id="12" />
+      <edge source="Militarism Costs Money" target="Militarism Costs Money++Militarism Hampers Economic Interests+++++++++++++People don't like spending money on war+Arbitration makes more financial sense+++Taxation+National Debt++War interupts commercial interests++++" id="13" />
+      <edge source="Militarism Costs Money" target="Militarism Costs Money+++++++++++++++People don't like spending money on war+++++++++++" id="14" />
+      <edge source="Militarism Costs Money" target="Militarism Costs Money+++++++++++++++++++Taxation+++++++" id="15" />
+      <edge source="Militarism Costs Money" target="Militarism Costs Money+++++Current Economic Systems Fuel War+++++++++++++++++++++" id="16" />
+      <edge source="Militarism Costs Money" target="Militarism Costs Money++++++++++War spending could be better spent elsewhere++++War spending is Waste++++++++++++" id="17" />
+      <edge source="Militarism Costs Money" target="Militarism Costs Money++Militarism Hampers Economic Interests+++++Opposition to war tax leads to socialism++++++War -&gt; Personal economy+++++&quot;Burden&quot;+Taxation+++++++" id="18" />
+      <edge source="Militarism Costs Money" target="Militarism Costs Money++++++++++++war as luxury/indulgent++++++++++++++" id="19" />
+      <edge source="Militarism Costs Money" target="Militarism Costs Money++Militarism Hampers Economic Interests++++++++++++++++&quot;Burden&quot;+Taxation+National Debt++++++" id="20" />
+      <edge source="Militarism Costs Money" target="Militarism Costs Money++Militarism Hampers Economic Interests++++++++War spending could be better spent elsewhere++++++++++National Debt++++++" id="21" />
+      <edge source="Militarism Costs Money" target="Militarism Costs Money++++++++++++++War spending is Waste++++++++++++" id="22" />
+      <edge source="Militarism Costs Money" target="Militarism Costs Money++Militarism Hampers Economic Interests++++++++War spending could be better spent elsewhere++++++++&quot;Burden&quot;+Taxation+++++++" id="23" />
+      <edge source="Militarism Costs Money" target="Militarism Costs Money++++++++++War spending could be better spent elsewhere++war as luxury/indulgent++++Arbitration makes more financial sense++++++++++" id="24" />
+      <edge source="Militarism Costs Money" target="Militarism Costs Money++Militarism Hampers Economic Interests++++++++++++War spending is Waste++++&quot;Burden&quot;+Taxation+++++++" id="25" />
+      <edge source="Militarism Costs Money" target="Militarism Costs Money++++++++++War spending could be better spent elsewhere++++War spending is Waste+++++Taxation+++++++" id="26" />
+      <edge source="Militarism Costs Money" target="Militarism Costs Money+++++++++++++++++War Spending is a failure of Gvmn. to preactice economy++Taxation+++++++" id="27" />
+      <edge source="Militarism Costs Money" target="Militarism Costs Money++Militarism Hampers Economic Interests++++++++++++++++&quot;Burden&quot;+Taxation+National Debt+++War Destroys / bankrupts the economy of a nation+++" id="28" />
+      <edge source="Militarism Costs Money" target="Militarism Costs Money+++++++++Armament is useless in an age of peace++++++++++Taxation+++++++" id="29" />
+      <edge source="Militarism Costs Money" target="Militarism Costs Money++++++++War as unprofitable / financial loss+++++++++++Taxation+++++++" id="30" />
+      <edge source="Militarism Costs Money" target="Militarism Costs Money++Militarism Hampers Economic Interests++Current Economic Systems Prevent War++++War as unprofitable / financial loss++++++War spending is Waste++++&quot;Burden&quot;+Taxation++++War Destroys / bankrupts the economy of a nation+++" id="31" />
+      <edge source="Militarism Costs Money" target="Militarism Costs Money++Militarism Hampers Economic Interests++Current Economic Systems Prevent War++++++++++++++&quot;Burden&quot;+Taxation+National Debt++++++Money as limiting reactant in war" id="32" />
+      <edge source="Militarism Costs Money" target="Militarism Costs Money+Peace Efforts Cost Money+++++++++++++++++++++++++" id="33" />
+      <edge source="Militarism Costs Money" target="Militarism Costs Money++++++Strategic Use of Economic Power Can Prevent War++++++++++++++++++++Money as limiting reactant in war" id="34" />
+      <edge source="Militarism Costs Money" target="Militarism Costs Money++Militarism Hampers Economic Interests++++++++++++War spending is Waste++++&quot;Burden&quot;++National Debt+economic loss from men not in workforce+++++" id="35" />
+      <edge source="Militarism Costs Money" target="Militarism Costs Money+Peace Efforts Cost Money+++Current Economic Systems Prevent War+++++++++++++++Taxation+++++++" id="36" />
+      <edge source="Militarism Costs Money" target="Militarism Costs Money++Militarism Hampers Economic Interests+++++Opposition to war tax leads to socialism+++++++++++&quot;Burden&quot;++++++++" id="37" />
+      <edge source="Militarism Costs Money" target="Militarism Costs Money++Militarism Hampers Economic Interests+++++++++++++++++++++++war disrupt commerce+" id="38" />
+      <edge source="Militarism Costs Money" target="Militarism Costs Money++Militarism Hampers Economic Interests++++++++War spending could be better spent elsewhere+++++++++Taxation+National Debt++++++" id="39" />
+      <edge source="Militarism Costs Money" target="Militarism Costs Money++Militarism Hampers Economic Interests++++++++++++War spending is Waste++++&quot;Burden&quot;++++++++" id="40" />
+      <edge source="Militarism Costs Money" target="Militarism Costs Money+++++++++Armament is useless in an age of peace+++++++++++++++++" id="41" />
+      <edge source="Militarism Costs Money" target="Militarism Costs Money++Militarism Hampers Economic Interests++++++++++++++++&quot;Burden&quot;+Taxation++economic loss from men not in workforce+++++" id="42" />
+      <edge source="Militarism Costs Money" target="Militarism Costs Money++Militarism Hampers Economic Interests++++++++++++++++++National Debt+economic loss from men not in workforce+++++" id="43" />
+      <edge source="Militarism Costs Money" target="Militarism Costs Money++Militarism Hampers Economic Interests++++++++War spending could be better spent elsewhere++++War spending is Waste++++&quot;Burden&quot;++++++++" id="44" />
+      <edge source="Militarism Costs Money" target="Militarism Costs Money++++++++++War spending could be better spent elsewhere++war as luxury/indulgent++War spending is Waste++++++++++++" id="45" />
+      <edge source="Militarism Costs Money" target="Militarism Costs Money+Peace Efforts Cost Money+++++++++++++War spending is Waste+++++Taxation+++++++" id="46" />
+      <edge source="Militarism Costs Money" target="Militarism Costs Money++Militarism Hampers Economic Interests++++++++War spending could be better spent elsewhere+militarism is a drain on resource+++++++++++++++" id="47" />
+      <edge source="Militarism Costs Money" target="Militarism Costs Money++Militarism Hampers Economic Interests+Militarism Supports Economic Interests++++++++++++++++Taxation+++++++" id="48" />
+      <edge source="Militarism Costs Money" target="Militarism Costs Money++++++++++++++War spending is Waste+++War Spending is a failure of Gvmn. to preactice economy+++++++++" id="49" />
+      <edge source="Militarism Costs Money" target="Militarism Costs Money++Militarism Hampers Economic Interests++++++++++++++++++++War interupts commercial interests++++" id="50" />
+      <edge source="Militarism Hampers Economic Interests" target="Militarism Costs Money++Militarism Hampers Economic Interests++++++++++++++++&quot;Burden&quot;+Taxation+++++++" id="51" />
+      <edge source="Militarism Hampers Economic Interests" target="Militarism Costs Money++Militarism Hampers Economic Interests++++++++++++++++++National Debt+++++war disrupt commerce+" id="52" />
+      <edge source="Militarism Hampers Economic Interests" target="Militarism Costs Money++Militarism Hampers Economic Interests++++++++++++++++&quot;Burden&quot;++National Debt++++++" id="53" />
+      <edge source="Militarism Hampers Economic Interests" target="++Militarism Hampers Economic Interests++++++++++++++++++++++Colony: make it worth it++" id="54" />
+      <edge source="Militarism Hampers Economic Interests" target="Militarism Costs Money++Militarism Hampers Economic Interests++++++++++++++++++National Debt++++++" id="55" />
+      <edge source="Militarism Hampers Economic Interests" target="Militarism Costs Money++Militarism Hampers Economic Interests++++++++++++++++&quot;Burden&quot;+++++War Destroys / bankrupts the economy of a nation+++" id="56" />
+      <edge source="Militarism Hampers Economic Interests" target="Militarism Costs Money++Militarism Hampers Economic Interests+++++++++++++++++Taxation+National Debt++++++Money as limiting reactant in war" id="57" />
+      <edge source="Militarism Hampers Economic Interests" target="Militarism Costs Money++Militarism Hampers Economic Interests+++++++++++++People don't like spending money on war+Arbitration makes more financial sense+++Taxation+National Debt++War interupts commercial interests++++" id="58" />
+      <edge source="Militarism Hampers Economic Interests" target="Militarism Costs Money++Militarism Hampers Economic Interests+++++Opposition to war tax leads to socialism++++++War -&gt; Personal economy+++++&quot;Burden&quot;+Taxation+++++++" id="59" />
+      <edge source="Militarism Hampers Economic Interests" target="Militarism Costs Money++Militarism Hampers Economic Interests++++++++++++++++&quot;Burden&quot;+Taxation+National Debt++++++" id="60" />
+      <edge source="Militarism Hampers Economic Interests" target="Militarism Costs Money++Militarism Hampers Economic Interests++++++++War spending could be better spent elsewhere++++++++++National Debt++++++" id="61" />
+      <edge source="Militarism Hampers Economic Interests" target="Militarism Costs Money++Militarism Hampers Economic Interests++++++++War spending could be better spent elsewhere++++++++&quot;Burden&quot;+Taxation+++++++" id="62" />
+      <edge source="Militarism Hampers Economic Interests" target="Militarism Costs Money++Militarism Hampers Economic Interests++++++++++++War spending is Waste++++&quot;Burden&quot;+Taxation+++++++" id="63" />
+      <edge source="Militarism Hampers Economic Interests" target="Militarism Costs Money++Militarism Hampers Economic Interests++++++++++++++++&quot;Burden&quot;+Taxation+National Debt+++War Destroys / bankrupts the economy of a nation+++" id="64" />
+      <edge source="Militarism Hampers Economic Interests" target="Militarism Costs Money++Militarism Hampers Economic Interests++Current Economic Systems Prevent War++++War as unprofitable / financial loss++++++War spending is Waste++++&quot;Burden&quot;+Taxation++++War Destroys / bankrupts the economy of a nation+++" id="65" />
+      <edge source="Militarism Hampers Economic Interests" target="Militarism Costs Money++Militarism Hampers Economic Interests++Current Economic Systems Prevent War++++++++++++++&quot;Burden&quot;+Taxation+National Debt++++++Money as limiting reactant in war" id="66" />
+      <edge source="Militarism Hampers Economic Interests" target="++Militarism Hampers Economic Interests++Current Economic Systems Prevent War++Strategic Use of Economic Power Can Prevent War++++++++++++++++War interupts commercial interests+War Destroys / bankrupts the economy of a nation+++" id="67" />
+      <edge source="Militarism Hampers Economic Interests" target="Militarism Costs Money++Militarism Hampers Economic Interests++++++++++++War spending is Waste++++&quot;Burden&quot;++National Debt+economic loss from men not in workforce+++++" id="68" />
+      <edge source="Militarism Hampers Economic Interests" target="Militarism Costs Money++Militarism Hampers Economic Interests+++++Opposition to war tax leads to socialism+++++++++++&quot;Burden&quot;++++++++" id="69" />
+      <edge source="Militarism Hampers Economic Interests" target="Militarism Costs Money++Militarism Hampers Economic Interests+++++++++++++++++++++++war disrupt commerce+" id="70" />
+      <edge source="Militarism Hampers Economic Interests" target="Militarism Costs Money++Militarism Hampers Economic Interests++++++++War spending could be better spent elsewhere+++++++++Taxation+National Debt++++++" id="71" />
+      <edge source="Militarism Hampers Economic Interests" target="Militarism Costs Money++Militarism Hampers Economic Interests++++++++++++War spending is Waste++++&quot;Burden&quot;++++++++" id="72" />
+      <edge source="Militarism Hampers Economic Interests" target="Militarism Costs Money++Militarism Hampers Economic Interests++++++++++++++++&quot;Burden&quot;+Taxation++economic loss from men not in workforce+++++" id="73" />
+      <edge source="Militarism Hampers Economic Interests" target="Militarism Costs Money++Militarism Hampers Economic Interests++++++++++++++++++National Debt+economic loss from men not in workforce+++++" id="74" />
+      <edge source="Militarism Hampers Economic Interests" target="Militarism Costs Money++Militarism Hampers Economic Interests++++++++War spending could be better spent elsewhere++++War spending is Waste++++&quot;Burden&quot;++++++++" id="75" />
+      <edge source="Militarism Hampers Economic Interests" target="Militarism Costs Money++Militarism Hampers Economic Interests++++++++War spending could be better spent elsewhere+militarism is a drain on resource+++++++++++++++" id="76" />
+      <edge source="Militarism Hampers Economic Interests" target="Militarism Costs Money++Militarism Hampers Economic Interests+Militarism Supports Economic Interests++++++++++++++++Taxation+++++++" id="77" />
+      <edge source="Militarism Hampers Economic Interests" target="Militarism Costs Money++Militarism Hampers Economic Interests++++++++++++++++++++War interupts commercial interests++++" id="78" />
+      <edge source="&quot;Burden&quot;" target="Militarism Costs Money++Militarism Hampers Economic Interests++++++++++++++++&quot;Burden&quot;+Taxation+++++++" id="79" />
+      <edge source="&quot;Burden&quot;" target="Militarism Costs Money++Militarism Hampers Economic Interests++++++++++++++++&quot;Burden&quot;++National Debt++++++" id="80" />
+      <edge source="&quot;Burden&quot;" target="Militarism Costs Money++Militarism Hampers Economic Interests++++++++++++++++&quot;Burden&quot;+++++War Destroys / bankrupts the economy of a nation+++" id="81" />
+      <edge source="&quot;Burden&quot;" target="Militarism Costs Money++Militarism Hampers Economic Interests+++++Opposition to war tax leads to socialism++++++War -&gt; Personal economy+++++&quot;Burden&quot;+Taxation+++++++" id="82" />
+      <edge source="&quot;Burden&quot;" target="Militarism Costs Money++Militarism Hampers Economic Interests++++++++++++++++&quot;Burden&quot;+Taxation+National Debt++++++" id="83" />
+      <edge source="&quot;Burden&quot;" target="Militarism Costs Money++Militarism Hampers Economic Interests++++++++War spending could be better spent elsewhere++++++++&quot;Burden&quot;+Taxation+++++++" id="84" />
+      <edge source="&quot;Burden&quot;" target="Militarism Costs Money++Militarism Hampers Economic Interests++++++++++++War spending is Waste++++&quot;Burden&quot;+Taxation+++++++" id="85" />
+      <edge source="&quot;Burden&quot;" target="Militarism Costs Money++Militarism Hampers Economic Interests++++++++++++++++&quot;Burden&quot;+Taxation+National Debt+++War Destroys / bankrupts the economy of a nation+++" id="86" />
+      <edge source="&quot;Burden&quot;" target="Militarism Costs Money++Militarism Hampers Economic Interests++Current Economic Systems Prevent War++++War as unprofitable / financial loss++++++War spending is Waste++++&quot;Burden&quot;+Taxation++++War Destroys / bankrupts the economy of a nation+++" id="87" />
+      <edge source="&quot;Burden&quot;" target="Militarism Costs Money++Militarism Hampers Economic Interests++Current Economic Systems Prevent War++++++++++++++&quot;Burden&quot;+Taxation+National Debt++++++Money as limiting reactant in war" id="88" />
+      <edge source="&quot;Burden&quot;" target="Militarism Costs Money++Militarism Hampers Economic Interests++++++++++++War spending is Waste++++&quot;Burden&quot;++National Debt+economic loss from men not in workforce+++++" id="89" />
+      <edge source="&quot;Burden&quot;" target="Militarism Costs Money++Militarism Hampers Economic Interests+++++Opposition to war tax leads to socialism+++++++++++&quot;Burden&quot;++++++++" id="90" />
+      <edge source="&quot;Burden&quot;" target="Militarism Costs Money++Militarism Hampers Economic Interests++++++++++++War spending is Waste++++&quot;Burden&quot;++++++++" id="91" />
+      <edge source="&quot;Burden&quot;" target="Militarism Costs Money++Militarism Hampers Economic Interests++++++++++++++++&quot;Burden&quot;+Taxation++economic loss from men not in workforce+++++" id="92" />
+      <edge source="&quot;Burden&quot;" target="Militarism Costs Money++Militarism Hampers Economic Interests++++++++War spending could be better spent elsewhere++++War spending is Waste++++&quot;Burden&quot;++++++++" id="93" />
+      <edge source="Militarism Costs Money++Militarism Hampers Economic Interests++++++++++++++++&quot;Burden&quot;+Taxation+++++++" target="Taxation" id="94" />
+      <edge source="Taxation" target="Militarism Costs Money+++++++++++++++People don't like spending money on war++++Taxation+++++++" id="95" />
+      <edge source="Taxation" target="Militarism Costs Money+++++++++++++++++++Taxation+National Debt++++++" id="96" />
+      <edge source="Taxation" target="Militarism Costs Money++Militarism Hampers Economic Interests+++++++++++++++++Taxation+National Debt++++++Money as limiting reactant in war" id="97" />
+      <edge source="Taxation" target="Militarism Costs Money++Militarism Hampers Economic Interests+++++++++++++People don't like spending money on war+Arbitration makes more financial sense+++Taxation+National Debt++War interupts commercial interests++++" id="98" />
+      <edge source="Taxation" target="Militarism Costs Money+++++++++++++++++++Taxation+++++++" id="99" />
+      <edge source="Taxation" target="Militarism Costs Money++Militarism Hampers Economic Interests+++++Opposition to war tax leads to socialism++++++War -&gt; Personal economy+++++&quot;Burden&quot;+Taxation+++++++" id="100" />
+      <edge source="Taxation" target="Militarism Costs Money++Militarism Hampers Economic Interests++++++++++++++++&quot;Burden&quot;+Taxation+National Debt++++++" id="101" />
+      <edge source="Taxation" target="Militarism Costs Money++Militarism Hampers Economic Interests++++++++War spending could be better spent elsewhere++++++++&quot;Burden&quot;+Taxation+++++++" id="102" />
+      <edge source="Taxation" target="Militarism Costs Money++Militarism Hampers Economic Interests++++++++++++War spending is Waste++++&quot;Burden&quot;+Taxation+++++++" id="103" />
+      <edge source="Taxation" target="Militarism Costs Money++++++++++War spending could be better spent elsewhere++++War spending is Waste+++++Taxation+++++++" id="104" />
+      <edge source="Taxation" target="Militarism Costs Money+++++++++++++++++War Spending is a failure of Gvmn. to preactice economy++Taxation+++++++" id="105" />
+      <edge source="Taxation" target="Militarism Costs Money++Militarism Hampers Economic Interests++++++++++++++++&quot;Burden&quot;+Taxation+National Debt+++War Destroys / bankrupts the economy of a nation+++" id="106" />
+      <edge source="Taxation" target="Militarism Costs Money+++++++++Armament is useless in an age of peace++++++++++Taxation+++++++" id="107" />
+      <edge source="Taxation" target="Militarism Costs Money++++++++War as unprofitable / financial loss+++++++++++Taxation+++++++" id="108" />
+      <edge source="Taxation" target="Militarism Costs Money++Militarism Hampers Economic Interests++Current Economic Systems Prevent War++++War as unprofitable / financial loss++++++War spending is Waste++++&quot;Burden&quot;+Taxation++++War Destroys / bankrupts the economy of a nation+++" id="109" />
+      <edge source="Taxation" target="Militarism Costs Money++Militarism Hampers Economic Interests++Current Economic Systems Prevent War++++++++++++++&quot;Burden&quot;+Taxation+National Debt++++++Money as limiting reactant in war" id="110" />
+      <edge source="Taxation" target="Militarism Costs Money+Peace Efforts Cost Money+++Current Economic Systems Prevent War+++++++++++++++Taxation+++++++" id="111" />
+      <edge source="Taxation" target="Militarism Costs Money++Militarism Hampers Economic Interests++++++++War spending could be better spent elsewhere+++++++++Taxation+National Debt++++++" id="112" />
+      <edge source="Taxation" target="Militarism Costs Money++Militarism Hampers Economic Interests++++++++++++++++&quot;Burden&quot;+Taxation++economic loss from men not in workforce+++++" id="113" />
+      <edge source="Taxation" target="Militarism Costs Money+Peace Efforts Cost Money+++++++++++++War spending is Waste+++++Taxation+++++++" id="114" />
+      <edge source="Taxation" target="Militarism Costs Money++Militarism Hampers Economic Interests+Militarism Supports Economic Interests++++++++++++++++Taxation+++++++" id="115" />
+      <edge source="Militarism Costs Money++++++++++War spending could be better spent elsewhere++++++++++++++++" target="War spending could be better spent elsewhere" id="116" />
+      <edge source="War spending could be better spent elsewhere" target="Militarism Costs Money++++++++++War spending could be better spent elsewhere++++War spending is Waste++++++++++++" id="117" />
+      <edge source="War spending could be better spent elsewhere" target="Militarism Costs Money++Militarism Hampers Economic Interests++++++++War spending could be better spent elsewhere++++++++++National Debt++++++" id="118" />
+      <edge source="War spending could be better spent elsewhere" target="Militarism Costs Money++Militarism Hampers Economic Interests++++++++War spending could be better spent elsewhere++++++++&quot;Burden&quot;+Taxation+++++++" id="119" />
+      <edge source="War spending could be better spent elsewhere" target="Militarism Costs Money++++++++++War spending could be better spent elsewhere++war as luxury/indulgent++++Arbitration makes more financial sense++++++++++" id="120" />
+      <edge source="War spending could be better spent elsewhere" target="Militarism Costs Money++++++++++War spending could be better spent elsewhere++++War spending is Waste+++++Taxation+++++++" id="121" />
+      <edge source="War spending could be better spent elsewhere" target="Militarism Costs Money++Militarism Hampers Economic Interests++++++++War spending could be better spent elsewhere+++++++++Taxation+National Debt++++++" id="122" />
+      <edge source="War spending could be better spent elsewhere" target="Militarism Costs Money++Militarism Hampers Economic Interests++++++++War spending could be better spent elsewhere++++War spending is Waste++++&quot;Burden&quot;++++++++" id="123" />
+      <edge source="War spending could be better spent elsewhere" target="Militarism Costs Money++++++++++War spending could be better spent elsewhere++war as luxury/indulgent++War spending is Waste++++++++++++" id="124" />
+      <edge source="War spending could be better spent elsewhere" target="Militarism Costs Money++Militarism Hampers Economic Interests++++++++War spending could be better spent elsewhere+militarism is a drain on resource+++++++++++++++" id="125" />
+      <edge source="Militarism Costs Money++Militarism Hampers Economic Interests++++++++++++++++++National Debt+++++war disrupt commerce+" target="National Debt" id="126" />
+      <edge source="Militarism Costs Money++Militarism Hampers Economic Interests++++++++++++++++++National Debt+++++war disrupt commerce+" target="war disrupt commerce" id="127" />
+      <edge source="National Debt" target="Militarism Costs Money++Militarism Hampers Economic Interests++++++++++++++++&quot;Burden&quot;++National Debt++++++" id="128" />
+      <edge source="National Debt" target="Militarism Costs Money+++++++++++++++++++Taxation+National Debt++++++" id="129" />
+      <edge source="National Debt" target="Militarism Costs Money++Militarism Hampers Economic Interests++++++++++++++++++National Debt++++++" id="130" />
+      <edge source="National Debt" target="Militarism Costs Money++Militarism Hampers Economic Interests+++++++++++++++++Taxation+National Debt++++++Money as limiting reactant in war" id="131" />
+      <edge source="National Debt" target="Militarism Costs Money++Militarism Hampers Economic Interests+++++++++++++People don't like spending money on war+Arbitration makes more financial sense+++Taxation+National Debt++War interupts commercial interests++++" id="132" />
+      <edge source="National Debt" target="Militarism Costs Money++Militarism Hampers Economic Interests++++++++++++++++&quot;Burden&quot;+Taxation+National Debt++++++" id="133" />
+      <edge source="National Debt" target="Militarism Costs Money++Militarism Hampers Economic Interests++++++++War spending could be better spent elsewhere++++++++++National Debt++++++" id="134" />
+      <edge source="National Debt" target="Militarism Costs Money++Militarism Hampers Economic Interests++++++++++++++++&quot;Burden&quot;+Taxation+National Debt+++War Destroys / bankrupts the economy of a nation+++" id="135" />
+      <edge source="National Debt" target="Militarism Costs Money++Militarism Hampers Economic Interests++Current Economic Systems Prevent War++++++++++++++&quot;Burden&quot;+Taxation+National Debt++++++Money as limiting reactant in war" id="136" />
+      <edge source="National Debt" target="Militarism Costs Money++Militarism Hampers Economic Interests++++++++++++War spending is Waste++++&quot;Burden&quot;++National Debt+economic loss from men not in workforce+++++" id="137" />
+      <edge source="National Debt" target="Militarism Costs Money++Militarism Hampers Economic Interests++++++++War spending could be better spent elsewhere+++++++++Taxation+National Debt++++++" id="138" />
+      <edge source="National Debt" target="Militarism Costs Money++Militarism Hampers Economic Interests++++++++++++++++++National Debt+economic loss from men not in workforce+++++" id="139" />
+      <edge source="war disrupt commerce" target="Militarism Costs Money++Militarism Hampers Economic Interests+++++++++++++++++++++++war disrupt commerce+" id="140" />
+      <edge source="Militarism Costs Money+++++++++++++++People don't like spending money on war++++Taxation+++++++" target="People don't like spending money on war" id="141" />
+      <edge source="People don't like spending money on war" target="Militarism Costs Money++Militarism Hampers Economic Interests+++++++++++++People don't like spending money on war+Arbitration makes more financial sense+++Taxation+National Debt++War interupts commercial interests++++" id="142" />
+      <edge source="People don't like spending money on war" target="Militarism Costs Money+++++++++++++++People don't like spending money on war+++++++++++" id="143" />
+      <edge source="++Militarism Hampers Economic Interests++++++++++++++++++++++Colony: make it worth it++" target="Colony: make it worth it" id="144" />
+      <edge source="Militarism Costs Money++++++++++++++++++++++++++Money as limiting reactant in war" target="Money as limiting reactant in war" id="145" />
+      <edge source="Money as limiting reactant in war" target="Militarism Costs Money++Militarism Hampers Economic Interests+++++++++++++++++Taxation+National Debt++++++Money as limiting reactant in war" id="146" />
+      <edge source="Money as limiting reactant in war" target="Militarism Costs Money++Militarism Hampers Economic Interests++Current Economic Systems Prevent War++++++++++++++&quot;Burden&quot;+Taxation+National Debt++++++Money as limiting reactant in war" id="147" />
+      <edge source="Money as limiting reactant in war" target="Militarism Costs Money++++++Strategic Use of Economic Power Can Prevent War++++++++++++++++++++Money as limiting reactant in war" id="148" />
+      <edge source="Militarism Costs Money++Militarism Hampers Economic Interests++++++++++++++++&quot;Burden&quot;+++++War Destroys / bankrupts the economy of a nation+++" target="War Destroys / bankrupts the economy of a nation" id="149" />
+      <edge source="War Destroys / bankrupts the economy of a nation" target="Militarism Costs Money++Militarism Hampers Economic Interests++++++++++++++++&quot;Burden&quot;+Taxation+National Debt+++War Destroys / bankrupts the economy of a nation+++" id="150" />
+      <edge source="War Destroys / bankrupts the economy of a nation" target="Militarism Costs Money++Militarism Hampers Economic Interests++Current Economic Systems Prevent War++++War as unprofitable / financial loss++++++War spending is Waste++++&quot;Burden&quot;+Taxation++++War Destroys / bankrupts the economy of a nation+++" id="151" />
+      <edge source="War Destroys / bankrupts the economy of a nation" target="++Militarism Hampers Economic Interests++Current Economic Systems Prevent War++Strategic Use of Economic Power Can Prevent War++++++++++++++++War interupts commercial interests+War Destroys / bankrupts the economy of a nation+++" id="152" />
+      <edge source="Militarism Costs Money++Militarism Hampers Economic Interests+++++++++++++People don't like spending money on war+Arbitration makes more financial sense+++Taxation+National Debt++War interupts commercial interests++++" target="Arbitration makes more financial sense" id="153" />
+      <edge source="Militarism Costs Money++Militarism Hampers Economic Interests+++++++++++++People don't like spending money on war+Arbitration makes more financial sense+++Taxation+National Debt++War interupts commercial interests++++" target="War interupts commercial interests" id="154" />
+      <edge source="Arbitration makes more financial sense" target="Militarism Costs Money++++++++++War spending could be better spent elsewhere++war as luxury/indulgent++++Arbitration makes more financial sense++++++++++" id="155" />
+      <edge source="War interupts commercial interests" target="++Militarism Hampers Economic Interests++Current Economic Systems Prevent War++Strategic Use of Economic Power Can Prevent War++++++++++++++++War interupts commercial interests+War Destroys / bankrupts the economy of a nation+++" id="156" />
+      <edge source="War interupts commercial interests" target="Militarism Costs Money++Militarism Hampers Economic Interests++++++++++++++++++++War interupts commercial interests++++" id="157" />
+      <edge source="Militarism Costs Money+++++Current Economic Systems Fuel War+++++++++++++++++++++" target="Current Economic Systems Fuel War" id="158" />
+      <edge source="Militarism Costs Money++++++++++War spending could be better spent elsewhere++++War spending is Waste++++++++++++" target="War spending is Waste" id="159" />
+      <edge source="War spending is Waste" target="Militarism Costs Money++++++++++++++War spending is Waste++++++++++++" id="160" />
+      <edge source="War spending is Waste" target="Militarism Costs Money++Militarism Hampers Economic Interests++++++++++++War spending is Waste++++&quot;Burden&quot;+Taxation+++++++" id="161" />
+      <edge source="War spending is Waste" target="Militarism Costs Money++++++++++War spending could be better spent elsewhere++++War spending is Waste+++++Taxation+++++++" id="162" />
+      <edge source="War spending is Waste" target="Militarism Costs Money++Militarism Hampers Economic Interests++Current Economic Systems Prevent War++++War as unprofitable / financial loss++++++War spending is Waste++++&quot;Burden&quot;+Taxation++++War Destroys / bankrupts the economy of a nation+++" id="163" />
+      <edge source="War spending is Waste" target="Militarism Costs Money++Militarism Hampers Economic Interests++++++++++++War spending is Waste++++&quot;Burden&quot;++National Debt+economic loss from men not in workforce+++++" id="164" />
+      <edge source="War spending is Waste" target="Militarism Costs Money++Militarism Hampers Economic Interests++++++++++++War spending is Waste++++&quot;Burden&quot;++++++++" id="165" />
+      <edge source="War spending is Waste" target="Militarism Costs Money++Militarism Hampers Economic Interests++++++++War spending could be better spent elsewhere++++War spending is Waste++++&quot;Burden&quot;++++++++" id="166" />
+      <edge source="War spending is Waste" target="Militarism Costs Money++++++++++War spending could be better spent elsewhere++war as luxury/indulgent++War spending is Waste++++++++++++" id="167" />
+      <edge source="War spending is Waste" target="Militarism Costs Money+Peace Efforts Cost Money+++++++++++++War spending is Waste+++++Taxation+++++++" id="168" />
+      <edge source="War spending is Waste" target="Militarism Costs Money++++++++++++++War spending is Waste+++War Spending is a failure of Gvmn. to preactice economy+++++++++" id="169" />
+      <edge source="Militarism Costs Money++Militarism Hampers Economic Interests+++++Opposition to war tax leads to socialism++++++War -&gt; Personal economy+++++&quot;Burden&quot;+Taxation+++++++" target="Opposition to war tax leads to socialism" id="170" />
+      <edge source="Militarism Costs Money++Militarism Hampers Economic Interests+++++Opposition to war tax leads to socialism++++++War -&gt; Personal economy+++++&quot;Burden&quot;+Taxation+++++++" target="War -&gt; Personal economy" id="171" />
+      <edge source="Opposition to war tax leads to socialism" target="Militarism Costs Money++Militarism Hampers Economic Interests+++++Opposition to war tax leads to socialism+++++++++++&quot;Burden&quot;++++++++" id="172" />
+      <edge source="Militarism Costs Money++++++++++++war as luxury/indulgent++++++++++++++" target="war as luxury/indulgent" id="173" />
+      <edge source="war as luxury/indulgent" target="Militarism Costs Money++++++++++War spending could be better spent elsewhere++war as luxury/indulgent++++Arbitration makes more financial sense++++++++++" id="174" />
+      <edge source="war as luxury/indulgent" target="Militarism Costs Money++++++++++War spending could be better spent elsewhere++war as luxury/indulgent++War spending is Waste++++++++++++" id="175" />
+      <edge source="Militarism Costs Money+++++++++++++++++War Spending is a failure of Gvmn. to preactice economy++Taxation+++++++" target="War Spending is a failure of Gvmn. to preactice economy" id="176" />
+      <edge source="War Spending is a failure of Gvmn. to preactice economy" target="Militarism Costs Money++++++++++++++War spending is Waste+++War Spending is a failure of Gvmn. to preactice economy+++++++++" id="177" />
+      <edge source="Militarism Costs Money+++++++++Armament is useless in an age of peace++++++++++Taxation+++++++" target="Armament is useless in an age of peace" id="178" />
+      <edge source="Armament is useless in an age of peace" target="Militarism Costs Money+++++++++Armament is useless in an age of peace+++++++++++++++++" id="179" />
+      <edge source="Militarism Costs Money++++++++War as unprofitable / financial loss+++++++++++Taxation+++++++" target="War as unprofitable / financial loss" id="180" />
+      <edge source="War as unprofitable / financial loss" target="Militarism Costs Money++Militarism Hampers Economic Interests++Current Economic Systems Prevent War++++War as unprofitable / financial loss++++++War spending is Waste++++&quot;Burden&quot;+Taxation++++War Destroys / bankrupts the economy of a nation+++" id="181" />
+      <edge source="Militarism Costs Money++Militarism Hampers Economic Interests++Current Economic Systems Prevent War++++War as unprofitable / financial loss++++++War spending is Waste++++&quot;Burden&quot;+Taxation++++War Destroys / bankrupts the economy of a nation+++" target="Current Economic Systems Prevent War" id="182" />
+      <edge source="Current Economic Systems Prevent War" target="Militarism Costs Money++Militarism Hampers Economic Interests++Current Economic Systems Prevent War++++++++++++++&quot;Burden&quot;+Taxation+National Debt++++++Money as limiting reactant in war" id="183" />
+      <edge source="Current Economic Systems Prevent War" target="++Militarism Hampers Economic Interests++Current Economic Systems Prevent War++Strategic Use of Economic Power Can Prevent War++++++++++++++++War interupts commercial interests+War Destroys / bankrupts the economy of a nation+++" id="184" />
+      <edge source="Current Economic Systems Prevent War" target="Militarism Costs Money+Peace Efforts Cost Money+++Current Economic Systems Prevent War+++++++++++++++Taxation+++++++" id="185" />
+      <edge source="++Militarism Hampers Economic Interests++Current Economic Systems Prevent War++Strategic Use of Economic Power Can Prevent War++++++++++++++++War interupts commercial interests+War Destroys / bankrupts the economy of a nation+++" target="Strategic Use of Economic Power Can Prevent War" id="186" />
+      <edge source="Strategic Use of Economic Power Can Prevent War" target="Militarism Costs Money++++++Strategic Use of Economic Power Can Prevent War++++++++++++++++++++Money as limiting reactant in war" id="187" />
+      <edge source="Militarism Costs Money+Peace Efforts Cost Money+++++++++++++++++++++++++" target="Peace Efforts Cost Money" id="188" />
+      <edge source="Peace Efforts Cost Money" target="Militarism Costs Money+Peace Efforts Cost Money+++Current Economic Systems Prevent War+++++++++++++++Taxation+++++++" id="189" />
+      <edge source="Peace Efforts Cost Money" target="Militarism Costs Money+Peace Efforts Cost Money+++++++++++++War spending is Waste+++++Taxation+++++++" id="190" />
+      <edge source="Militarism Costs Money++Militarism Hampers Economic Interests++++++++++++War spending is Waste++++&quot;Burden&quot;++National Debt+economic loss from men not in workforce+++++" target="economic loss from men not in workforce" id="191" />
+      <edge source="economic loss from men not in workforce" target="Militarism Costs Money++Militarism Hampers Economic Interests++++++++++++++++&quot;Burden&quot;+Taxation++economic loss from men not in workforce+++++" id="192" />
+      <edge source="economic loss from men not in workforce" target="Militarism Costs Money++Militarism Hampers Economic Interests++++++++++++++++++National Debt+economic loss from men not in workforce+++++" id="193" />
+      <edge source="Militarism Costs Money++Militarism Hampers Economic Interests++++++++War spending could be better spent elsewhere+militarism is a drain on resource+++++++++++++++" target="militarism is a drain on resource" id="194" />
+      <edge source="Militarism Costs Money++Militarism Hampers Economic Interests+Militarism Supports Economic Interests++++++++++++++++Taxation+++++++" target="Militarism Supports Economic Interests" id="195" />
+    </edges>
+  </graph>
+</gexf>

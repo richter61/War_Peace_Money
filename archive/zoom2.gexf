@@ -1,0 +1,436 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2026-12-07">
+    <creator>NetworkX 3.7</creator>
+  </meta>
+  <graph defaultedgetype="undirected" mode="static" name="">
+    <attributes mode="static" class="node">
+      <attribute id="0" title="label_fr" type="string" />
+      <attribute id="1" title="quantity" type="long" />
+      <attribute id="2" title="size" type="long" />
+    </attributes>
+    <nodes>
+      <node id="++++++++++++++++++&quot;Burden&quot;+Taxation+++++++" label="++++++++++++++++++&quot;Burden&quot;+Taxation+++++++">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="3" />
+          <attvalue for="2" value="3" />
+        </attvalues>
+      </node>
+      <node id="&quot;Burden&quot;" label="&quot;Burden&quot;">
+        <attvalues>
+          <attvalue for="0" value="&quot;Burden&quot;" />
+          <attvalue for="1" value="4" />
+          <attvalue for="2" value="4" />
+        </attvalues>
+      </node>
+      <node id="Taxation" label="Taxation">
+        <attvalues>
+          <attvalue for="0" value="Taxation" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="++++++++++++++++++++National Debt+++++war disrupt commerce+" label="++++++++++++++++++++National Debt+++++war disrupt commerce+">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="National Debt" label="National Debt">
+        <attvalues>
+          <attvalue for="0" value="National Debt" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="2" />
+        </attvalues>
+      </node>
+      <node id="war disrupt commerce" label="war disrupt commerce">
+        <attvalues>
+          <attvalue for="0" value="war disrupt commerce" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="++++++++++++++++++&quot;Burden&quot;++National Debt++++++" label="++++++++++++++++++&quot;Burden&quot;++National Debt++++++">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="2" />
+        </attvalues>
+      </node>
+      <node id="++++++++++++++++++&quot;Burden&quot;+++++War Destroys / bankrupts the economy of a nation+++" label="++++++++++++++++++&quot;Burden&quot;+++++War Destroys / bankrupts the economy of a nation+++">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="2" />
+        </attvalues>
+      </node>
+      <node id="War Destroys / bankrupts the economy of a nation" label="War Destroys / bankrupts the economy of a nation">
+        <attvalues>
+          <attvalue for="0" value="War Destroys / bankrupts the economy of a nation" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="+++++++++++++++++++Taxation+National Debt++++++Money as limiting reactant in war" label="+++++++++++++++++++Taxation+National Debt++++++Money as limiting reactant in war">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="Money as limiting reactant in war" label="Money as limiting reactant in war">
+        <attvalues>
+          <attvalue for="0" value="Money as limiting reactant in war" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="+++++++++++++++People don't like spending money on war+Arbitration makes more financial sense+++Taxation+National Debt++War interupts commercial interests++++" label="+++++++++++++++People don't like spending money on war+Arbitration makes more financial sense+++Taxation+National Debt++War interupts commercial interests++++">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="People don't like spending money on war" label="People don't like spending money on war">
+        <attvalues>
+          <attvalue for="0" value="People don't like spending money on war" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="Arbitration makes more financial sense" label="Arbitration makes more financial sense">
+        <attvalues>
+          <attvalue for="0" value="Arbitration makes more financial sense" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="War interupts commercial interests" label="War interupts commercial interests">
+        <attvalues>
+          <attvalue for="0" value="War interupts commercial interests" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="+++++++Opposition to war tax leads to socialism++++++War -&gt; Personal economy+++++&quot;Burden&quot;+Taxation+++++++" label="+++++++Opposition to war tax leads to socialism++++++War -&gt; Personal economy+++++&quot;Burden&quot;+Taxation+++++++">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="Opposition to war tax leads to socialism" label="Opposition to war tax leads to socialism">
+        <attvalues>
+          <attvalue for="0" value="Opposition to war tax leads to socialism" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="War -&gt; Personal economy" label="War -&gt; Personal economy">
+        <attvalues>
+          <attvalue for="0" value="War -&gt; Personal economy" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="++++++++++++++++++&quot;Burden&quot;+Taxation+National Debt++++++" label="++++++++++++++++++&quot;Burden&quot;+Taxation+National Debt++++++">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="2" />
+        </attvalues>
+      </node>
+      <node id="++++++++++War spending could be better spent elsewhere++++++++++National Debt++++++" label="++++++++++War spending could be better spent elsewhere++++++++++National Debt++++++">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="War spending could be better spent elsewhere" label="War spending could be better spent elsewhere">
+        <attvalues>
+          <attvalue for="0" value="War spending could be better spent elsewhere" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="++++++++++War spending could be better spent elsewhere++++++++&quot;Burden&quot;+Taxation+++++++" label="++++++++++War spending could be better spent elsewhere++++++++&quot;Burden&quot;+Taxation+++++++">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="++++++++++++++War spending is Waste++++&quot;Burden&quot;+Taxation+++++++" label="++++++++++++++War spending is Waste++++&quot;Burden&quot;+Taxation+++++++">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="2" />
+        </attvalues>
+      </node>
+      <node id="War spending is Waste" label="War spending is Waste">
+        <attvalues>
+          <attvalue for="0" value="War spending is Waste" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="++++++++++++++++++&quot;Burden&quot;+Taxation+National Debt+++War Destroys / bankrupts the economy of a nation+++" label="++++++++++++++++++&quot;Burden&quot;+Taxation+National Debt+++War Destroys / bankrupts the economy of a nation+++">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="++++Current Economic Systems Prevent War++++War as unprofitable / financial loss++++++War spending is Waste++++&quot;Burden&quot;+Taxation++++War Destroys / bankrupts the economy of a nation+++" label="++++Current Economic Systems Prevent War++++War as unprofitable / financial loss++++++War spending is Waste++++&quot;Burden&quot;+Taxation++++War Destroys / bankrupts the economy of a nation+++">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="Current Economic Systems Prevent War" label="Current Economic Systems Prevent War">
+        <attvalues>
+          <attvalue for="0" value="Current Economic Systems Prevent War" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="War as unprofitable / financial loss" label="War as unprofitable / financial loss">
+        <attvalues>
+          <attvalue for="0" value="War as unprofitable / financial loss" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="++++Current Economic Systems Prevent War++++++++++++++&quot;Burden&quot;+Taxation+National Debt++++++Money as limiting reactant in war" label="++++Current Economic Systems Prevent War++++++++++++++&quot;Burden&quot;+Taxation+National Debt++++++Money as limiting reactant in war">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="++++++++++++++War spending is Waste++++&quot;Burden&quot;++National Debt+economic loss from men not in workforce+++++" label="++++++++++++++War spending is Waste++++&quot;Burden&quot;++National Debt+economic loss from men not in workforce+++++">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="economic loss from men not in workforce" label="economic loss from men not in workforce">
+        <attvalues>
+          <attvalue for="0" value="economic loss from men not in workforce" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="+++++++Opposition to war tax leads to socialism+++++++++++&quot;Burden&quot;++++++++" label="+++++++Opposition to war tax leads to socialism+++++++++++&quot;Burden&quot;++++++++">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="++++++++++War spending could be better spent elsewhere+++++++++Taxation+National Debt++++++" label="++++++++++War spending could be better spent elsewhere+++++++++Taxation+National Debt++++++">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="++++++++++++++War spending is Waste++++&quot;Burden&quot;++++++++" label="++++++++++++++War spending is Waste++++&quot;Burden&quot;++++++++">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="++++++++++++++++++&quot;Burden&quot;+Taxation++economic loss from men not in workforce+++++" label="++++++++++++++++++&quot;Burden&quot;+Taxation++economic loss from men not in workforce+++++">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="++++++++++++++++++++National Debt+economic loss from men not in workforce+++++" label="++++++++++++++++++++National Debt+economic loss from men not in workforce+++++">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="++++++++++War spending could be better spent elsewhere++++War spending is Waste++++&quot;Burden&quot;++++++++" label="++++++++++War spending could be better spent elsewhere++++War spending is Waste++++&quot;Burden&quot;++++++++">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="++++++++++War spending could be better spent elsewhere+militarism is a drain on resource+++++++++++++++" label="++++++++++War spending could be better spent elsewhere+militarism is a drain on resource+++++++++++++++">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="militarism is a drain on resource" label="militarism is a drain on resource">
+        <attvalues>
+          <attvalue for="0" value="militarism is a drain on resource" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="+++Militarism Supports Economic Interests++++++++++++++++Taxation+++++++" label="+++Militarism Supports Economic Interests++++++++++++++++Taxation+++++++">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="Militarism Supports Economic Interests" label="Militarism Supports Economic Interests">
+        <attvalues>
+          <attvalue for="0" value="Militarism Supports Economic Interests" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="Militarism Costs Money" label="Militarism Costs Money">
+        <attvalues>
+          <attvalue for="0" value="Militarism Costs Money" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="Peace Efforts Cost Money" label="Peace Efforts Cost Money">
+        <attvalues>
+          <attvalue for="0" value="Peace Efforts Cost Money" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="Militarism Hampers Economic Interests" label="Militarism Hampers Economic Interests">
+        <attvalues>
+          <attvalue for="0" value="Militarism Hampers Economic Interests" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="Current Economic Systems Fuel War" label="Current Economic Systems Fuel War">
+        <attvalues>
+          <attvalue for="0" value="Current Economic Systems Fuel War" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="Strategic Use of Economic Power Can Prevent War" label="Strategic Use of Economic Power Can Prevent War">
+        <attvalues>
+          <attvalue for="0" value="Strategic Use of Economic Power Can Prevent War" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="Armament is useless in an age of peace" label="Armament is useless in an age of peace">
+        <attvalues>
+          <attvalue for="0" value="Armament is useless in an age of peace" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="war as luxury/indulgent" label="war as luxury/indulgent">
+        <attvalues>
+          <attvalue for="0" value="war as luxury/indulgent" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="War Spending is a failure of Gvmn. to preactice economy" label="War Spending is a failure of Gvmn. to preactice economy">
+        <attvalues>
+          <attvalue for="0" value="War Spending is a failure of Gvmn. to preactice economy" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="Colony: make it worth it" label="Colony: make it worth it">
+        <attvalues>
+          <attvalue for="0" value="Colony: make it worth it" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+    </nodes>
+    <edges>
+      <edge source="++++++++++++++++++&quot;Burden&quot;+Taxation+++++++" target="&quot;Burden&quot;" id="0" />
+      <edge source="++++++++++++++++++&quot;Burden&quot;+Taxation+++++++" target="Taxation" id="1" />
+      <edge source="&quot;Burden&quot;" target="++++++++++++++++++&quot;Burden&quot;++National Debt++++++" id="2" />
+      <edge source="&quot;Burden&quot;" target="++++++++++++++++++&quot;Burden&quot;+++++War Destroys / bankrupts the economy of a nation+++" id="3" />
+      <edge source="&quot;Burden&quot;" target="+++++++Opposition to war tax leads to socialism++++++War -&gt; Personal economy+++++&quot;Burden&quot;+Taxation+++++++" id="4" />
+      <edge source="&quot;Burden&quot;" target="++++++++++++++++++&quot;Burden&quot;+Taxation+National Debt++++++" id="5" />
+      <edge source="&quot;Burden&quot;" target="++++++++++War spending could be better spent elsewhere++++++++&quot;Burden&quot;+Taxation+++++++" id="6" />
+      <edge source="&quot;Burden&quot;" target="++++++++++++++War spending is Waste++++&quot;Burden&quot;+Taxation+++++++" id="7" />
+      <edge source="&quot;Burden&quot;" target="++++++++++++++++++&quot;Burden&quot;+Taxation+National Debt+++War Destroys / bankrupts the economy of a nation+++" id="8" />
+      <edge source="&quot;Burden&quot;" target="++++Current Economic Systems Prevent War++++War as unprofitable / financial loss++++++War spending is Waste++++&quot;Burden&quot;+Taxation++++War Destroys / bankrupts the economy of a nation+++" id="9" />
+      <edge source="&quot;Burden&quot;" target="++++Current Economic Systems Prevent War++++++++++++++&quot;Burden&quot;+Taxation+National Debt++++++Money as limiting reactant in war" id="10" />
+      <edge source="&quot;Burden&quot;" target="++++++++++++++War spending is Waste++++&quot;Burden&quot;++National Debt+economic loss from men not in workforce+++++" id="11" />
+      <edge source="&quot;Burden&quot;" target="+++++++Opposition to war tax leads to socialism+++++++++++&quot;Burden&quot;++++++++" id="12" />
+      <edge source="&quot;Burden&quot;" target="++++++++++++++War spending is Waste++++&quot;Burden&quot;++++++++" id="13" />
+      <edge source="&quot;Burden&quot;" target="++++++++++++++++++&quot;Burden&quot;+Taxation++economic loss from men not in workforce+++++" id="14" />
+      <edge source="&quot;Burden&quot;" target="++++++++++War spending could be better spent elsewhere++++War spending is Waste++++&quot;Burden&quot;++++++++" id="15" />
+      <edge source="Taxation" target="+++++++++++++++++++Taxation+National Debt++++++Money as limiting reactant in war" id="16" />
+      <edge source="Taxation" target="+++++++++++++++People don't like spending money on war+Arbitration makes more financial sense+++Taxation+National Debt++War interupts commercial interests++++" id="17" />
+      <edge source="Taxation" target="+++++++Opposition to war tax leads to socialism++++++War -&gt; Personal economy+++++&quot;Burden&quot;+Taxation+++++++" id="18" />
+      <edge source="Taxation" target="++++++++++++++++++&quot;Burden&quot;+Taxation+National Debt++++++" id="19" />
+      <edge source="Taxation" target="++++++++++War spending could be better spent elsewhere++++++++&quot;Burden&quot;+Taxation+++++++" id="20" />
+      <edge source="Taxation" target="++++++++++++++War spending is Waste++++&quot;Burden&quot;+Taxation+++++++" id="21" />
+      <edge source="Taxation" target="++++++++++++++++++&quot;Burden&quot;+Taxation+National Debt+++War Destroys / bankrupts the economy of a nation+++" id="22" />
+      <edge source="Taxation" target="++++Current Economic Systems Prevent War++++War as unprofitable / financial loss++++++War spending is Waste++++&quot;Burden&quot;+Taxation++++War Destroys / bankrupts the economy of a nation+++" id="23" />
+      <edge source="Taxation" target="++++Current Economic Systems Prevent War++++++++++++++&quot;Burden&quot;+Taxation+National Debt++++++Money as limiting reactant in war" id="24" />
+      <edge source="Taxation" target="++++++++++War spending could be better spent elsewhere+++++++++Taxation+National Debt++++++" id="25" />
+      <edge source="Taxation" target="++++++++++++++++++&quot;Burden&quot;+Taxation++economic loss from men not in workforce+++++" id="26" />
+      <edge source="Taxation" target="+++Militarism Supports Economic Interests++++++++++++++++Taxation+++++++" id="27" />
+      <edge source="++++++++++++++++++++National Debt+++++war disrupt commerce+" target="National Debt" id="28" />
+      <edge source="++++++++++++++++++++National Debt+++++war disrupt commerce+" target="war disrupt commerce" id="29" />
+      <edge source="National Debt" target="++++++++++++++++++&quot;Burden&quot;++National Debt++++++" id="30" />
+      <edge source="National Debt" target="+++++++++++++++++++Taxation+National Debt++++++Money as limiting reactant in war" id="31" />
+      <edge source="National Debt" target="+++++++++++++++People don't like spending money on war+Arbitration makes more financial sense+++Taxation+National Debt++War interupts commercial interests++++" id="32" />
+      <edge source="National Debt" target="++++++++++++++++++&quot;Burden&quot;+Taxation+National Debt++++++" id="33" />
+      <edge source="National Debt" target="++++++++++War spending could be better spent elsewhere++++++++++National Debt++++++" id="34" />
+      <edge source="National Debt" target="++++++++++++++++++&quot;Burden&quot;+Taxation+National Debt+++War Destroys / bankrupts the economy of a nation+++" id="35" />
+      <edge source="National Debt" target="++++Current Economic Systems Prevent War++++++++++++++&quot;Burden&quot;+Taxation+National Debt++++++Money as limiting reactant in war" id="36" />
+      <edge source="National Debt" target="++++++++++++++War spending is Waste++++&quot;Burden&quot;++National Debt+economic loss from men not in workforce+++++" id="37" />
+      <edge source="National Debt" target="++++++++++War spending could be better spent elsewhere+++++++++Taxation+National Debt++++++" id="38" />
+      <edge source="National Debt" target="++++++++++++++++++++National Debt+economic loss from men not in workforce+++++" id="39" />
+      <edge source="++++++++++++++++++&quot;Burden&quot;+++++War Destroys / bankrupts the economy of a nation+++" target="War Destroys / bankrupts the economy of a nation" id="40" />
+      <edge source="War Destroys / bankrupts the economy of a nation" target="++++++++++++++++++&quot;Burden&quot;+Taxation+National Debt+++War Destroys / bankrupts the economy of a nation+++" id="41" />
+      <edge source="War Destroys / bankrupts the economy of a nation" target="++++Current Economic Systems Prevent War++++War as unprofitable / financial loss++++++War spending is Waste++++&quot;Burden&quot;+Taxation++++War Destroys / bankrupts the economy of a nation+++" id="42" />
+      <edge source="+++++++++++++++++++Taxation+National Debt++++++Money as limiting reactant in war" target="Money as limiting reactant in war" id="43" />
+      <edge source="Money as limiting reactant in war" target="++++Current Economic Systems Prevent War++++++++++++++&quot;Burden&quot;+Taxation+National Debt++++++Money as limiting reactant in war" id="44" />
+      <edge source="+++++++++++++++People don't like spending money on war+Arbitration makes more financial sense+++Taxation+National Debt++War interupts commercial interests++++" target="People don't like spending money on war" id="45" />
+      <edge source="+++++++++++++++People don't like spending money on war+Arbitration makes more financial sense+++Taxation+National Debt++War interupts commercial interests++++" target="Arbitration makes more financial sense" id="46" />
+      <edge source="+++++++++++++++People don't like spending money on war+Arbitration makes more financial sense+++Taxation+National Debt++War interupts commercial interests++++" target="War interupts commercial interests" id="47" />
+      <edge source="+++++++Opposition to war tax leads to socialism++++++War -&gt; Personal economy+++++&quot;Burden&quot;+Taxation+++++++" target="Opposition to war tax leads to socialism" id="48" />
+      <edge source="+++++++Opposition to war tax leads to socialism++++++War -&gt; Personal economy+++++&quot;Burden&quot;+Taxation+++++++" target="War -&gt; Personal economy" id="49" />
+      <edge source="Opposition to war tax leads to socialism" target="+++++++Opposition to war tax leads to socialism+++++++++++&quot;Burden&quot;++++++++" id="50" />
+      <edge source="++++++++++War spending could be better spent elsewhere++++++++++National Debt++++++" target="War spending could be better spent elsewhere" id="51" />
+      <edge source="War spending could be better spent elsewhere" target="++++++++++War spending could be better spent elsewhere++++++++&quot;Burden&quot;+Taxation+++++++" id="52" />
+      <edge source="War spending could be better spent elsewhere" target="++++++++++War spending could be better spent elsewhere+++++++++Taxation+National Debt++++++" id="53" />
+      <edge source="War spending could be better spent elsewhere" target="++++++++++War spending could be better spent elsewhere++++War spending is Waste++++&quot;Burden&quot;++++++++" id="54" />
+      <edge source="War spending could be better spent elsewhere" target="++++++++++War spending could be better spent elsewhere+militarism is a drain on resource+++++++++++++++" id="55" />
+      <edge source="++++++++++++++War spending is Waste++++&quot;Burden&quot;+Taxation+++++++" target="War spending is Waste" id="56" />
+      <edge source="War spending is Waste" target="++++Current Economic Systems Prevent War++++War as unprofitable / financial loss++++++War spending is Waste++++&quot;Burden&quot;+Taxation++++War Destroys / bankrupts the economy of a nation+++" id="57" />
+      <edge source="War spending is Waste" target="++++++++++++++War spending is Waste++++&quot;Burden&quot;++National Debt+economic loss from men not in workforce+++++" id="58" />
+      <edge source="War spending is Waste" target="++++++++++++++War spending is Waste++++&quot;Burden&quot;++++++++" id="59" />
+      <edge source="War spending is Waste" target="++++++++++War spending could be better spent elsewhere++++War spending is Waste++++&quot;Burden&quot;++++++++" id="60" />
+      <edge source="++++Current Economic Systems Prevent War++++War as unprofitable / financial loss++++++War spending is Waste++++&quot;Burden&quot;+Taxation++++War Destroys / bankrupts the economy of a nation+++" target="Current Economic Systems Prevent War" id="61" />
+      <edge source="++++Current Economic Systems Prevent War++++War as unprofitable / financial loss++++++War spending is Waste++++&quot;Burden&quot;+Taxation++++War Destroys / bankrupts the economy of a nation+++" target="War as unprofitable / financial loss" id="62" />
+      <edge source="Current Economic Systems Prevent War" target="++++Current Economic Systems Prevent War++++++++++++++&quot;Burden&quot;+Taxation+National Debt++++++Money as limiting reactant in war" id="63" />
+      <edge source="++++++++++++++War spending is Waste++++&quot;Burden&quot;++National Debt+economic loss from men not in workforce+++++" target="economic loss from men not in workforce" id="64" />
+      <edge source="economic loss from men not in workforce" target="++++++++++++++++++&quot;Burden&quot;+Taxation++economic loss from men not in workforce+++++" id="65" />
+      <edge source="economic loss from men not in workforce" target="++++++++++++++++++++National Debt+economic loss from men not in workforce+++++" id="66" />
+      <edge source="++++++++++War spending could be better spent elsewhere+militarism is a drain on resource+++++++++++++++" target="militarism is a drain on resource" id="67" />
+      <edge source="+++Militarism Supports Economic Interests++++++++++++++++Taxation+++++++" target="Militarism Supports Economic Interests" id="68" />
+    </edges>
+  </graph>
+</gexf>

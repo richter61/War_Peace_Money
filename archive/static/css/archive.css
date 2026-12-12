@@ -1,0 +1,27 @@
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+
+#grid-container{
+    align-items: start;
+    display: inline-grid; 
+    grid-template-columns: repeat(2, 1fr); 
+    gap: 2px;
+    background-color: #cccccc;
+}
+
+.cell{
+    width: 30px;
+    height: 30px;
+    background-color: white;
+}
+
+.cell:hover {
+  background-color: green;
+}
+
+.first_column{
+    width: 90px;
+}

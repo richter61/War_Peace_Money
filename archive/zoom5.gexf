@@ -1,0 +1,455 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2026-12-07">
+    <creator>NetworkX 3.7</creator>
+  </meta>
+  <graph defaultedgetype="undirected" mode="static" name="">
+    <attributes mode="static" class="node">
+      <attribute id="0" title="label_fr" type="string" />
+      <attribute id="1" title="quantity" type="long" />
+      <attribute id="2" title="size" type="long" />
+      <attribute id="3" title="color" type="string" />
+    </attributes>
+    <nodes>
+      <node id="The People+++Taxation+Burden++++++" label="The People+++Taxation+Burden++++++">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="4" />
+          <attvalue for="2" value="4" />
+          <attvalue for="3" value="#ff7a7a" />
+        </attvalues>
+      </node>
+      <node id="The People" label="The People">
+        <attvalues>
+          <attvalue for="0" value="The People" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="#e81f1f" />
+        </attvalues>
+      </node>
+      <node id="Taxation" label="Taxation">
+        <attvalues>
+          <attvalue for="0" value="Taxation" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="#b4b4b4" />
+        </attvalues>
+      </node>
+      <node id="Burden" label="Burden">
+        <attvalues>
+          <attvalue for="0" value="Burden" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="#b4b4b4" />
+        </attvalues>
+      </node>
+      <node id="The People++++Burden++++++" label="The People++++Burden++++++">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="#ff7a7a" />
+        </attvalues>
+      </node>
+      <node id="+A Nation or Nations++++++Interuption of Commerce+National Debt+National Bankruptcy+" label="+A Nation or Nations++++++Interuption of Commerce+National Debt+National Bankruptcy+">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="#5c92f4" />
+        </attvalues>
+      </node>
+      <node id="A Nation or Nations" label="A Nation or Nations">
+        <attvalues>
+          <attvalue for="0" value="A Nation or Nations" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="#114ebd" />
+        </attvalues>
+      </node>
+      <node id="Interuption of Commerce" label="Interuption of Commerce">
+        <attvalues>
+          <attvalue for="0" value="Interuption of Commerce" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="#b4b4b4" />
+        </attvalues>
+      </node>
+      <node id="National Debt" label="National Debt">
+        <attvalues>
+          <attvalue for="0" value="National Debt" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="#b4b4b4" />
+        </attvalues>
+      </node>
+      <node id="National Bankruptcy" label="National Bankruptcy">
+        <attvalues>
+          <attvalue for="0" value="National Bankruptcy" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="#b4b4b4" />
+        </attvalues>
+      </node>
+      <node id="+A Nation or Nations+++Burden++++National Debt++" label="+A Nation or Nations+++Burden++++National Debt++">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="#5c92f4" />
+        </attvalues>
+      </node>
+      <node id="+A Nation or Nations++Taxation+++++National Debt++" label="+A Nation or Nations++Taxation+++++National Debt++">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="#5c92f4" />
+        </attvalues>
+      </node>
+      <node id="+A Nation or Nations+++++++National Debt++" label="+A Nation or Nations+++++++National Debt++">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="#5c92f4" />
+        </attvalues>
+      </node>
+      <node id="+A Nation or Nations+++Burden++++++" label="+A Nation or Nations+++Burden++++++">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="#5c92f4" />
+        </attvalues>
+      </node>
+      <node id="The People++++Burden+Waste+++++" label="The People++++Burden+Waste+++++">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="#ff7a7a" />
+        </attvalues>
+      </node>
+      <node id="Waste" label="Waste">
+        <attvalues>
+          <attvalue for="0" value="Waste" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="#b4b4b4" />
+        </attvalues>
+      </node>
+      <node id="The People+A Nation or Nations+The Laborer / Toiler / Poor++Burden+++++National Bankruptcy+" label="The People+A Nation or Nations+The Laborer / Toiler / Poor++Burden+++++National Bankruptcy+">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="#946f1d" />
+        </attvalues>
+      </node>
+      <node id="The Laborer / Toiler / Poor" label="The Laborer / Toiler / Poor">
+        <attvalues>
+          <attvalue for="0" value="The Laborer / Toiler / Poor" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="#fdd535" />
+        </attvalues>
+      </node>
+      <node id="+A Nation or Nations++Taxation+++++++" label="+A Nation or Nations++Taxation+++++++">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="#5c92f4" />
+        </attvalues>
+      </node>
+      <node id="The People+++Taxation++++Interuption of Commerce+National Debt++" label="The People+++Taxation++++Interuption of Commerce+National Debt++">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="#ff7a7a" />
+        </attvalues>
+      </node>
+      <node id="The People+++Taxation+Burden+Waste+++++" label="The People+++Taxation+Burden+Waste+++++">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="#ff7a7a" />
+        </attvalues>
+      </node>
+      <node id="The People+++Taxation+Burden++++National Debt++" label="The People+++Taxation+Burden++++National Debt++">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="#ff7a7a" />
+        </attvalues>
+      </node>
+      <node id="+A Nation or Nations+++Burden++++National Debt++Money Could be Better Spent Elsewhere" label="+A Nation or Nations+++Burden++++National Debt++Money Could be Better Spent Elsewhere">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="#5c92f4" />
+        </attvalues>
+      </node>
+      <node id="Money Could be Better Spent Elsewhere" label="Money Could be Better Spent Elsewhere">
+        <attvalues>
+          <attvalue for="0" value="Money Could be Better Spent Elsewhere" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="#b4b4b4" />
+        </attvalues>
+      </node>
+      <node id="The People+++Taxation+Burden++++++Money Could be Better Spent Elsewhere" label="The People+++Taxation+Burden++++++Money Could be Better Spent Elsewhere">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="#ff7a7a" />
+        </attvalues>
+      </node>
+      <node id="+A Nation or Nations+++Burden+Waste+++++" label="+A Nation or Nations+++Burden+Waste+++++">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="#5c92f4" />
+        </attvalues>
+      </node>
+      <node id="The People+A Nation or Nations++Taxation+Burden++++National Debt++" label="The People+A Nation or Nations++Taxation+Burden++++National Debt++">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="#e2a9f1" />
+        </attvalues>
+      </node>
+      <node id="The People+A Nation or Nations++Taxation+Burden+Waste++++National Bankruptcy+" label="The People+A Nation or Nations++Taxation+Burden+Waste++++National Bankruptcy+">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="#e2a9f1" />
+        </attvalues>
+      </node>
+      <node id="+A Nation or Nations++Taxation+Burden+Waste+++National Debt++" label="+A Nation or Nations++Taxation+Burden+Waste+++National Debt++">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="#5c92f4" />
+        </attvalues>
+      </node>
+      <node id="The People+A Nation or Nations+The Laborer / Toiler / Poor+Taxation+Burden+++Interuption of Commerce+National Debt++" label="The People+A Nation or Nations+The Laborer / Toiler / Poor+Taxation+Burden+++Interuption of Commerce+National Debt++">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="#946f1d" />
+        </attvalues>
+      </node>
+      <node id="+A Nation or Nations+++Burden+Waste+Men Removed from Indutry++National Debt++Money Could be Better Spent Elsewhere" label="+A Nation or Nations+++Burden+Waste+Men Removed from Indutry++National Debt++Money Could be Better Spent Elsewhere">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="#5c92f4" />
+        </attvalues>
+      </node>
+      <node id="Men Removed from Indutry" label="Men Removed from Indutry">
+        <attvalues>
+          <attvalue for="0" value="Men Removed from Indutry" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="#b4b4b4" />
+        </attvalues>
+      </node>
+      <node id="The People+A Nation or Nations+The Laborer / Toiler / Poor++Burden++++National Debt++" label="The People+A Nation or Nations+The Laborer / Toiler / Poor++Burden++++National Debt++">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="#946f1d" />
+        </attvalues>
+      </node>
+      <node id="+A Nation or Nations++++++Interuption of Commerce+++" label="+A Nation or Nations++++++Interuption of Commerce+++">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="#5c92f4" />
+        </attvalues>
+      </node>
+      <node id="++The Laborer / Toiler / Poor+Taxation+++++++Money Could be Better Spent Elsewhere" label="++The Laborer / Toiler / Poor+Taxation+++++++Money Could be Better Spent Elsewhere">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="#f6db6f" />
+        </attvalues>
+      </node>
+      <node id="++The Laborer / Toiler / Poor+Taxation+Burden++Men Removed from Indutry++++" label="++The Laborer / Toiler / Poor+Taxation+Burden++Men Removed from Indutry++++">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="#f6db6f" />
+        </attvalues>
+      </node>
+      <node id="The People++The Laborer / Toiler / Poor+Taxation+Burden++++National Debt++" label="The People++The Laborer / Toiler / Poor+Taxation+Burden++++National Debt++">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="#ffba5f" />
+        </attvalues>
+      </node>
+      <node id="The People++++++Men Removed from Indutry++National Debt++" label="The People++++++Men Removed from Indutry++National Debt++">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="#ff7a7a" />
+        </attvalues>
+      </node>
+      <node id="++The Laborer / Toiler / Poor++Burden+Waste+++++Money Could be Better Spent Elsewhere" label="++The Laborer / Toiler / Poor++Burden+Waste+++++Money Could be Better Spent Elsewhere">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="#f6db6f" />
+        </attvalues>
+      </node>
+      <node id="+A Nation or Nations+++++++++Money Could be Better Spent Elsewhere" label="+A Nation or Nations+++++++++Money Could be Better Spent Elsewhere">
+        <attvalues>
+          <attvalue for="0" value="" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="#5c92f4" />
+        </attvalues>
+      </node>
+      <node id="Slows a Nation's economy" label="Slows a Nation's economy">
+        <attvalues>
+          <attvalue for="0" value="Slows a Nation's economy" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="#b4b4b4" />
+        </attvalues>
+      </node>
+    </nodes>
+    <edges>
+      <edge source="The People+++Taxation+Burden++++++" target="The People" id="0" />
+      <edge source="The People+++Taxation+Burden++++++" target="Taxation" id="1" />
+      <edge source="The People+++Taxation+Burden++++++" target="Burden" id="2" />
+      <edge source="The People" target="The People++++Burden++++++" id="3" />
+      <edge source="The People" target="The People++++Burden+Waste+++++" id="4" />
+      <edge source="The People" target="The People+A Nation or Nations+The Laborer / Toiler / Poor++Burden+++++National Bankruptcy+" id="5" />
+      <edge source="The People" target="The People+++Taxation++++Interuption of Commerce+National Debt++" id="6" />
+      <edge source="The People" target="The People+++Taxation+Burden+Waste+++++" id="7" />
+      <edge source="The People" target="The People+++Taxation+Burden++++National Debt++" id="8" />
+      <edge source="The People" target="The People+++Taxation+Burden++++++Money Could be Better Spent Elsewhere" id="9" />
+      <edge source="The People" target="The People+A Nation or Nations++Taxation+Burden++++National Debt++" id="10" />
+      <edge source="The People" target="The People+A Nation or Nations++Taxation+Burden+Waste++++National Bankruptcy+" id="11" />
+      <edge source="The People" target="The People+A Nation or Nations+The Laborer / Toiler / Poor+Taxation+Burden+++Interuption of Commerce+National Debt++" id="12" />
+      <edge source="The People" target="The People+A Nation or Nations+The Laborer / Toiler / Poor++Burden++++National Debt++" id="13" />
+      <edge source="The People" target="The People++The Laborer / Toiler / Poor+Taxation+Burden++++National Debt++" id="14" />
+      <edge source="The People" target="The People++++++Men Removed from Indutry++National Debt++" id="15" />
+      <edge source="Taxation" target="+A Nation or Nations++Taxation+++++National Debt++" id="16" />
+      <edge source="Taxation" target="+A Nation or Nations++Taxation+++++++" id="17" />
+      <edge source="Taxation" target="The People+++Taxation++++Interuption of Commerce+National Debt++" id="18" />
+      <edge source="Taxation" target="The People+++Taxation+Burden+Waste+++++" id="19" />
+      <edge source="Taxation" target="The People+++Taxation+Burden++++National Debt++" id="20" />
+      <edge source="Taxation" target="The People+++Taxation+Burden++++++Money Could be Better Spent Elsewhere" id="21" />
+      <edge source="Taxation" target="The People+A Nation or Nations++Taxation+Burden++++National Debt++" id="22" />
+      <edge source="Taxation" target="The People+A Nation or Nations++Taxation+Burden+Waste++++National Bankruptcy+" id="23" />
+      <edge source="Taxation" target="+A Nation or Nations++Taxation+Burden+Waste+++National Debt++" id="24" />
+      <edge source="Taxation" target="The People+A Nation or Nations+The Laborer / Toiler / Poor+Taxation+Burden+++Interuption of Commerce+National Debt++" id="25" />
+      <edge source="Taxation" target="++The Laborer / Toiler / Poor+Taxation+++++++Money Could be Better Spent Elsewhere" id="26" />
+      <edge source="Taxation" target="++The Laborer / Toiler / Poor+Taxation+Burden++Men Removed from Indutry++++" id="27" />
+      <edge source="Taxation" target="The People++The Laborer / Toiler / Poor+Taxation+Burden++++National Debt++" id="28" />
+      <edge source="Burden" target="The People++++Burden++++++" id="29" />
+      <edge source="Burden" target="+A Nation or Nations+++Burden++++National Debt++" id="30" />
+      <edge source="Burden" target="+A Nation or Nations+++Burden++++++" id="31" />
+      <edge source="Burden" target="The People++++Burden+Waste+++++" id="32" />
+      <edge source="Burden" target="The People+A Nation or Nations+The Laborer / Toiler / Poor++Burden+++++National Bankruptcy+" id="33" />
+      <edge source="Burden" target="The People+++Taxation+Burden+Waste+++++" id="34" />
+      <edge source="Burden" target="The People+++Taxation+Burden++++National Debt++" id="35" />
+      <edge source="Burden" target="+A Nation or Nations+++Burden++++National Debt++Money Could be Better Spent Elsewhere" id="36" />
+      <edge source="Burden" target="The People+++Taxation+Burden++++++Money Could be Better Spent Elsewhere" id="37" />
+      <edge source="Burden" target="+A Nation or Nations+++Burden+Waste+++++" id="38" />
+      <edge source="Burden" target="The People+A Nation or Nations++Taxation+Burden++++National Debt++" id="39" />
+      <edge source="Burden" target="The People+A Nation or Nations++Taxation+Burden+Waste++++National Bankruptcy+" id="40" />
+      <edge source="Burden" target="+A Nation or Nations++Taxation+Burden+Waste+++National Debt++" id="41" />
+      <edge source="Burden" target="The People+A Nation or Nations+The Laborer / Toiler / Poor+Taxation+Burden+++Interuption of Commerce+National Debt++" id="42" />
+      <edge source="Burden" target="+A Nation or Nations+++Burden+Waste+Men Removed from Indutry++National Debt++Money Could be Better Spent Elsewhere" id="43" />
+      <edge source="Burden" target="The People+A Nation or Nations+The Laborer / Toiler / Poor++Burden++++National Debt++" id="44" />
+      <edge source="Burden" target="++The Laborer / Toiler / Poor+Taxation+Burden++Men Removed from Indutry++++" id="45" />
+      <edge source="Burden" target="The People++The Laborer / Toiler / Poor+Taxation+Burden++++National Debt++" id="46" />
+      <edge source="Burden" target="++The Laborer / Toiler / Poor++Burden+Waste+++++Money Could be Better Spent Elsewhere" id="47" />
+      <edge source="+A Nation or Nations++++++Interuption of Commerce+National Debt+National Bankruptcy+" target="A Nation or Nations" id="48" />
+      <edge source="+A Nation or Nations++++++Interuption of Commerce+National Debt+National Bankruptcy+" target="Interuption of Commerce" id="49" />
+      <edge source="+A Nation or Nations++++++Interuption of Commerce+National Debt+National Bankruptcy+" target="National Debt" id="50" />
+      <edge source="+A Nation or Nations++++++Interuption of Commerce+National Debt+National Bankruptcy+" target="National Bankruptcy" id="51" />
+      <edge source="A Nation or Nations" target="+A Nation or Nations+++Burden++++National Debt++" id="52" />
+      <edge source="A Nation or Nations" target="+A Nation or Nations++Taxation+++++National Debt++" id="53" />
+      <edge source="A Nation or Nations" target="+A Nation or Nations+++++++National Debt++" id="54" />
+      <edge source="A Nation or Nations" target="+A Nation or Nations+++Burden++++++" id="55" />
+      <edge source="A Nation or Nations" target="The People+A Nation or Nations+The Laborer / Toiler / Poor++Burden+++++National Bankruptcy+" id="56" />
+      <edge source="A Nation or Nations" target="+A Nation or Nations++Taxation+++++++" id="57" />
+      <edge source="A Nation or Nations" target="+A Nation or Nations+++Burden++++National Debt++Money Could be Better Spent Elsewhere" id="58" />
+      <edge source="A Nation or Nations" target="+A Nation or Nations+++Burden+Waste+++++" id="59" />
+      <edge source="A Nation or Nations" target="The People+A Nation or Nations++Taxation+Burden++++National Debt++" id="60" />
+      <edge source="A Nation or Nations" target="The People+A Nation or Nations++Taxation+Burden+Waste++++National Bankruptcy+" id="61" />
+      <edge source="A Nation or Nations" target="+A Nation or Nations++Taxation+Burden+Waste+++National Debt++" id="62" />
+      <edge source="A Nation or Nations" target="The People+A Nation or Nations+The Laborer / Toiler / Poor+Taxation+Burden+++Interuption of Commerce+National Debt++" id="63" />
+      <edge source="A Nation or Nations" target="+A Nation or Nations+++Burden+Waste+Men Removed from Indutry++National Debt++Money Could be Better Spent Elsewhere" id="64" />
+      <edge source="A Nation or Nations" target="The People+A Nation or Nations+The Laborer / Toiler / Poor++Burden++++National Debt++" id="65" />
+      <edge source="A Nation or Nations" target="+A Nation or Nations++++++Interuption of Commerce+++" id="66" />
+      <edge source="A Nation or Nations" target="+A Nation or Nations+++++++++Money Could be Better Spent Elsewhere" id="67" />
+      <edge source="Interuption of Commerce" target="The People+++Taxation++++Interuption of Commerce+National Debt++" id="68" />
+      <edge source="Interuption of Commerce" target="The People+A Nation or Nations+The Laborer / Toiler / Poor+Taxation+Burden+++Interuption of Commerce+National Debt++" id="69" />
+      <edge source="Interuption of Commerce" target="+A Nation or Nations++++++Interuption of Commerce+++" id="70" />
+      <edge source="National Debt" target="+A Nation or Nations+++Burden++++National Debt++" id="71" />
+      <edge source="National Debt" target="+A Nation or Nations++Taxation+++++National Debt++" id="72" />
+      <edge source="National Debt" target="+A Nation or Nations+++++++National Debt++" id="73" />
+      <edge source="National Debt" target="The People+++Taxation++++Interuption of Commerce+National Debt++" id="74" />
+      <edge source="National Debt" target="The People+++Taxation+Burden++++National Debt++" id="75" />
+      <edge source="National Debt" target="+A Nation or Nations+++Burden++++National Debt++Money Could be Better Spent Elsewhere" id="76" />
+      <edge source="National Debt" target="The People+A Nation or Nations++Taxation+Burden++++National Debt++" id="77" />
+      <edge source="National Debt" target="+A Nation or Nations++Taxation+Burden+Waste+++National Debt++" id="78" />
+      <edge source="National Debt" target="The People+A Nation or Nations+The Laborer / Toiler / Poor+Taxation+Burden+++Interuption of Commerce+National Debt++" id="79" />
+      <edge source="National Debt" target="+A Nation or Nations+++Burden+Waste+Men Removed from Indutry++National Debt++Money Could be Better Spent Elsewhere" id="80" />
+      <edge source="National Debt" target="The People+A Nation or Nations+The Laborer / Toiler / Poor++Burden++++National Debt++" id="81" />
+      <edge source="National Debt" target="The People++The Laborer / Toiler / Poor+Taxation+Burden++++National Debt++" id="82" />
+      <edge source="National Debt" target="The People++++++Men Removed from Indutry++National Debt++" id="83" />
+      <edge source="National Bankruptcy" target="The People+A Nation or Nations+The Laborer / Toiler / Poor++Burden+++++National Bankruptcy+" id="84" />
+      <edge source="National Bankruptcy" target="The People+A Nation or Nations++Taxation+Burden+Waste++++National Bankruptcy+" id="85" />
+      <edge source="The People++++Burden+Waste+++++" target="Waste" id="86" />
+      <edge source="Waste" target="The People+++Taxation+Burden+Waste+++++" id="87" />
+      <edge source="Waste" target="+A Nation or Nations+++Burden+Waste+++++" id="88" />
+      <edge source="Waste" target="The People+A Nation or Nations++Taxation+Burden+Waste++++National Bankruptcy+" id="89" />
+      <edge source="Waste" target="+A Nation or Nations++Taxation+Burden+Waste+++National Debt++" id="90" />
+      <edge source="Waste" target="+A Nation or Nations+++Burden+Waste+Men Removed from Indutry++National Debt++Money Could be Better Spent Elsewhere" id="91" />
+      <edge source="Waste" target="++The Laborer / Toiler / Poor++Burden+Waste+++++Money Could be Better Spent Elsewhere" id="92" />
+      <edge source="The People+A Nation or Nations+The Laborer / Toiler / Poor++Burden+++++National Bankruptcy+" target="The Laborer / Toiler / Poor" id="93" />
+      <edge source="The Laborer / Toiler / Poor" target="The People+A Nation or Nations+The Laborer / Toiler / Poor+Taxation+Burden+++Interuption of Commerce+National Debt++" id="94" />
+      <edge source="The Laborer / Toiler / Poor" target="The People+A Nation or Nations+The Laborer / Toiler / Poor++Burden++++National Debt++" id="95" />
+      <edge source="The Laborer / Toiler / Poor" target="++The Laborer / Toiler / Poor+Taxation+++++++Money Could be Better Spent Elsewhere" id="96" />
+      <edge source="The Laborer / Toiler / Poor" target="++The Laborer / Toiler / Poor+Taxation+Burden++Men Removed from Indutry++++" id="97" />
+      <edge source="The Laborer / Toiler / Poor" target="The People++The Laborer / Toiler / Poor+Taxation+Burden++++National Debt++" id="98" />
+      <edge source="The Laborer / Toiler / Poor" target="++The Laborer / Toiler / Poor++Burden+Waste+++++Money Could be Better Spent Elsewhere" id="99" />
+      <edge source="+A Nation or Nations+++Burden++++National Debt++Money Could be Better Spent Elsewhere" target="Money Could be Better Spent Elsewhere" id="100" />
+      <edge source="Money Could be Better Spent Elsewhere" target="The People+++Taxation+Burden++++++Money Could be Better Spent Elsewhere" id="101" />
+      <edge source="Money Could be Better Spent Elsewhere" target="+A Nation or Nations+++Burden+Waste+Men Removed from Indutry++National Debt++Money Could be Better Spent Elsewhere" id="102" />
+      <edge source="Money Could be Better Spent Elsewhere" target="++The Laborer / Toiler / Poor+Taxation+++++++Money Could be Better Spent Elsewhere" id="103" />
+      <edge source="Money Could be Better Spent Elsewhere" target="++The Laborer / Toiler / Poor++Burden+Waste+++++Money Could be Better Spent Elsewhere" id="104" />
+      <edge source="Money Could be Better Spent Elsewhere" target="+A Nation or Nations+++++++++Money Could be Better Spent Elsewhere" id="105" />
+      <edge source="+A Nation or Nations+++Burden+Waste+Men Removed from Indutry++National Debt++Money Could be Better Spent Elsewhere" target="Men Removed from Indutry" id="106" />
+      <edge source="Men Removed from Indutry" target="++The Laborer / Toiler / Poor+Taxation+Burden++Men Removed from Indutry++++" id="107" />
+      <edge source="Men Removed from Indutry" target="The People++++++Men Removed from Indutry++National Debt++" id="108" />
+    </edges>
+  </graph>
+</gexf>
